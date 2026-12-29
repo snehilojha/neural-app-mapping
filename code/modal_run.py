@@ -11,6 +11,8 @@
     modal run --detach modal_run.py::train              train the AI-only map, with the safety stop (step 4)
     modal run modal_run.py::final_practice              the final test's program on 20 practice tasks
     modal run --detach modal_run.py::final              the final test on the 200, once (step 5)
+    modal run --detach modal_run.py::search_choose      which kind of search is the best rival, on held-back practice tasks
+    modal run --detach modal_run.py::search_final --kind K --setting S     the AI-only map against search, once
 """
 import subprocess, sys
 from pathlib import Path
@@ -18,7 +20,7 @@ from pathlib import Path
 import modal
 
 # Only these files leave the laptop. raw_pages.jsonl (rough notes) is not one of them.
-FILES = """other_model.py short_map_test.py short_full_test.py make_practice.py save_answers.py train_map.py try_map.py train_big.py final_test.py clicking_test.py choose_wording.py settings_copy.py step3_test.py review_questions.py
+FILES = """other_model.py short_map_test.py short_full_test.py make_practice.py save_answers.py train_map.py try_map.py train_big.py final_test.py search_test.py clicking_test.py choose_wording.py settings_copy.py step3_test.py review_questions.py
 settings_map.txt questions.jsonl questions_lock.json practice_tasks.jsonl search_candidates.jsonl crossed_out.jsonl""".split()
 SMALL = ("Qwen/Qwen3-1.7B", "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e")
 BIG = ("Qwen/Qwen3-32B", "9216db5781bf21249d130ec9da846c4624c16137")
@@ -147,6 +149,33 @@ def final():
     if out.exists():
         raise SystemExit(f"{out.name} already exists. The real test runs once.")
     out.write_bytes(final_run.remote("test", ""))
+    print("saved", out.name)
+
+
+# search_test_plan.md
+@app.function(gpu="A100-80GB", timeout=1800, **ONCE)
+def search_run(job, kind="", setting=""):
+    kept = Path("/models/search") / ("choose.json" if job == "choose" else "search_answers_32b.jsonl")
+    kept.parent.mkdir(exist_ok=True)
+    more = [str(STEP3 / "tasks.jsonl"), str(kept)] if job == "choose" else [str(kept), kind, setting]
+    try:
+        subprocess.run([sys.executable, "/work/search_test.py", folder(BIG), "/models/step4/ai_map_short.safetensors", job, *more], cwd="/work", check=True)
+    finally:
+        models.commit()
+    return kept.read_bytes()
+
+
+@app.local_entrypoint()
+def search_choose():
+    (HERE / "big" / "search_choose.json").write_bytes(search_run.remote("choose"))
+
+
+@app.local_entrypoint()
+def search_final(kind: str, setting: str):
+    out = HERE / "search_answers_32b.jsonl"
+    if out.exists():
+        raise SystemExit(f"{out.name} already exists. The real test runs once.")
+    out.write_bytes(search_run.remote("test", kind, setting))
     print("saved", out.name)
 
 

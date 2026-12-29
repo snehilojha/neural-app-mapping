@@ -1,0 +1,16 @@
+167 held-back tasks. The search alone: right page first 87, in the top 5 134, top 10 139
+
+settings, seconds per task:
+  usual      : no map 0.513, full map 0.628, AI-only map 0.315 | same clicks as usual in 72 of 72
+  no copying : no map 0.509, full map 0.568, AI-only map 0.310 | same clicks as usual in 72 of 72
+fastest for the full map: no copying
+
+kinds of search:
+  5 pages                     : finished  97 of 167 = 58.1% | clicks 4.05 | ran out 33 | tokens 1054 | seconds 0.570 | per step 0.113
+  10 pages                    : finished 105 of 167 = 62.9% | clicks 3.81 | ran out 26 | tokens 1612 | seconds 0.776 | per step 0.161
+  5 pages + list              : finished  98 of 167 = 58.7% | clicks 3.85 | ran out 24 | tokens 1029 | seconds 0.588 | per step 0.121
+  10 pages + list             : finished  98 of 167 = 58.7% | clicks 3.69 | ran out 26 | tokens 1597 | seconds 0.805 | per step 0.171
+  10 pages + screen           : finished 114 of 167 = 68.3% | clicks 3.24 | ran out 16 | tokens 2000 | seconds 0.861 | per step 0.203
+
+CHOSEN: '10 pages + screen', setting 'no copying'
+most graphics memory 70.3 GB

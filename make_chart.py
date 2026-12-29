@@ -1,10 +1,10 @@
 """Draw chart.svg from the saved answers. Nothing to install: python make_chart.py"""
-from check_results import HERE, WAYS, load
+from check_results import HERE, SEARCH as WAYS, load
 
 INK, SOFT, LINE, GREY, BLUE = "#191919", "#666666", "#d9d9d9", "#b3b3b3", "#257de0"
 WIDTH, TOP, ROW, BAR = 860, 118, 42, 22
 PANELS = [("Tasks finished, out of 200", "more is better", 150, 270, 200, lambda w: sum(x["finished"] for x in w), "{:.0f}"),
-          ("Seconds per task", "less is better", 540, 230, 0.8, lambda w: sum(x["seconds"] for x in w) / len(w), "{:.2f}")]
+          ("Seconds per task", "less is better", 540, 230, 1.2, lambda w: sum(x["seconds"] for x in w) / len(w), "{:.2f}")]
 
 
 def text(x, y, words, size=14, color=INK, weight=400, anchor="start"):
@@ -18,9 +18,9 @@ def bar(x, y, length, color):
 
 
 def main():
-    tasks = load()
+    tasks = load("search_answers_32b.jsonl")
     height = TOP + ROW * len(WAYS) + 44
-    title = "The AI-only map finishes nearly as many tasks as the full map, in less than half the time"
+    title = "About as many tasks finished as search or the full map, in much less time"
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {height}" width="{WIDTH}" height="{height}" role="img" '
            f'font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif">', "TITLE",
            f'<rect width="{WIDTH}" height="{height}" fill="#ffffff"/>', text(24, 38, title, 18, weight=600)]

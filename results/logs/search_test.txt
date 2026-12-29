@@ -1,0 +1,48 @@
+50 tasks done
+100 tasks done
+150 tasks done
+200 tasks done
+
+all (200)
+  no map                      : finished 117 of 200 = 58.5% | clicks 4.50 | ran out 39 | tokens 1086 | seconds 0.618 | per step 0.112
+  full map                    : finished 136 of 200 = 68.0% | clicks 2.96 | ran out 16 | tokens 326 | seconds 0.614 | per step 0.155
+  AI-only map                 : finished 131 of 200 = 65.5% | clicks 2.57 | ran out  7 | tokens 288 | seconds 0.281 | per step 0.079
+  search                      : finished 137 of 200 = 68.5% | clicks 4.15 | ran out 38 | tokens 2236 | seconds 1.122 | per step 0.218
+  no help                     : finished  63 of 200 = 31.5% | clicks 4.47 | ran out 50 | tokens 407 | seconds 0.400 | per step 0.073
+
+Super User (21)
+  no map                      : finished   5 of 21 = 23.8% | clicks 6.57 | ran out  9 | tokens 1675 | seconds 0.918 | per step 0.121
+  full map                    : finished  15 of 21 = 71.4% | clicks 2.48 | ran out  1 | tokens 290 | seconds 0.530 | per step 0.152
+  AI-only map                 : finished  15 of 21 = 71.4% | clicks 2.67 | ran out  1 | tokens 315 | seconds 0.285 | per step 0.078
+  search                      : finished  12 of 21 = 57.1% | clicks 3.86 | ran out  4 | tokens 2129 | seconds 1.066 | per step 0.220
+  no help                     : finished  11 of 21 = 52.4% | clicks 4.71 | ran out  5 | tokens 439 | seconds 0.413 | per step 0.072
+
+Microsoft (31)
+  no map                      : finished  18 of 31 = 58.1% | clicks 4.26 | ran out  6 | tokens 962 | seconds 0.565 | per step 0.108
+  full map                    : finished  20 of 31 = 64.5% | clicks 2.52 | ran out  1 | tokens 279 | seconds 0.548 | per step 0.156
+  AI-only map                 : finished  20 of 31 = 64.5% | clicks 2.39 | ran out  1 | tokens 271 | seconds 0.266 | per step 0.078
+  search                      : finished  20 of 31 = 64.5% | clicks 4.35 | ran out  5 | tokens 2363 | seconds 1.163 | per step 0.217
+  no help                     : finished  16 of 31 = 51.6% | clicks 2.68 | ran out  1 | tokens 249 | seconds 0.261 | per step 0.071
+
+Windows search list (148)
+  no map                      : finished  94 of 148 = 63.5% | clicks 4.25 | ran out 24 | tokens 1028 | seconds 0.586 | per step 0.112
+  full map                    : finished 101 of 148 = 68.2% | clicks 3.13 | ran out 14 | tokens 341 | seconds 0.640 | per step 0.155
+  AI-only map                 : finished  96 of 148 = 64.9% | clicks 2.59 | ran out  5 | tokens 288 | seconds 0.283 | per step 0.079
+  search                      : finished 105 of 148 = 70.9% | clicks 4.15 | ran out 29 | tokens 2225 | seconds 1.121 | per step 0.218
+  no help                     : finished  36 of 148 = 24.3% | clicks 4.82 | ran out 44 | tokens 436 | seconds 0.427 | per step 0.073
+
+the same 50 tasks, seconds per task, no copying / usual:
+  no map       0.609 / 0.614
+  full map     0.547 / 0.615
+  AI-only map  0.269 / 0.274
+  search       1.071 / 1.087
+  no help      0.457 / 0.464
+
+THE RULES
+  A. AI-only map against search: -3.0 per 100 (likely -10.2 to +4.2), time -75% | only the map 24 | only search 30
+  B. AI-only map against no map: +7.0 per 100 (likely -0.3 to +14.3), time -55%
+  B. AI-only map against full map: -2.5 per 100 (likely -8.6 to +3.6), time -54%
+  C. AI-only map against no help: +34.0 per 100 (likely +26.6 to +41.4), time -30%
+  also: search against no map: +10.0 per 100 (likely +2.9 to +17.1), time +82% | search against the full map: +0.5 per 100 (likely -5.9 to +6.9), time +83%
+most graphics memory 70.3 GB
+saved search_answers_32b.jsonl

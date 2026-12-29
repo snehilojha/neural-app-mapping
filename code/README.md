@@ -7,7 +7,8 @@ These are the programs exactly as they ran, so their fingerprints still match th
 | `train_map.py` | **the main part:** trains the notes. Start here |
 | `train_big.py` | the real training run on Qwen3 32B: a race between two starting points, a safety stop halfway, then the rest |
 | `make_practice.py`, `save_answers.py` | write the practice tasks, and save how the model with the full map scores each button |
-| `final_test.py` | the final test, with the three rules built in |
+| `final_test.py` | test 1, with the three rules built in |
+| `search_test.py` | test 2: the word search, the way with no help, and the rules |
 | `settings_copy.py` | the saved copy of Windows Settings that can be clicked through |
 | `clicking_test.py` | one task: read the screen, pick a button, repeat |
 | `try_map.py` | loads a trained map and clicks with it |
@@ -18,7 +19,7 @@ These are the programs exactly as they ran, so their fingerprints still match th
 
 ## Run it from the start
 
-This rents GPUs and costs money. It cost me about $4: $3.62 to make the map and $0.39 for the final test.
+This rents GPUs and costs money. It cost me about $5: $3.62 to make the map, $0.39 for test 1 and $1.17 for test 2.
 
 ```
 pip install -r ../requirements.txt
@@ -30,10 +31,13 @@ modal run --detach modal_run.py::practice_answers
 modal run --detach modal_run.py::train
 modal run modal_run.py::final_practice
 modal run --detach modal_run.py::final
+modal run --detach modal_run.py::search_choose
+modal run --detach modal_run.py::search_final --kind "10 pages + screen" --setting "no copying"
 ```
 
-- **Your own map has another fingerprint.** `final_test.py` only accepts the exact notes that were fixed before the test. To test yours, put its
-  sha256 in `NOTES`.
+- **The practice files are made again.** The programs write them to `code/big/`. The ones my map was trained on are in `../practice_data/`.
+- **Your own map has another fingerprint.** Both tests only accept the exact notes that were fixed before the test. To test yours, put its
+  sha256 in `NOTES` in `final_test.py`.
 - **The trained map is not in here,** because it is 141 MB.
 - **The rough page data (`raw_pages.jsonl`) is not in here either,** because it comes from a personal computer. Without it, `build_map.py`
   and the programs that collected the tasks can be read but not run. What they made is here: `settings_map.txt` and `questions.jsonl`.

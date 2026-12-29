@@ -1,0 +1,12 @@
+2090 steps to practice on, 317 held back, 536 notes, start: short, rate 0.005
+a lazy guess gets the same click 59.0% of the time
+  0.0 min | round     0 | practice 0.000 | held back 8.604 | same click 36.6% | on hard steps 53.8%
+  0.6 min | round   100 | practice 1.412 | held back 0.594 | same click 48.6% | on hard steps 39.2%
+  1.2 min | round   200 | practice 0.525 | held back 0.427 | same click 50.2% | on hard steps 37.7%
+  1.7 min | round   300 | practice 0.343 | held back 0.378 | same click 58.7% | on hard steps 48.5%
+  2.3 min | round   400 | practice 0.259 | held back 0.359 | same click 65.9% | on hard steps 67.7%
+  2.9 min | round   500 | practice 0.211 | held back 0.317 | same click 71.0% | on hard steps 71.5%
+  3.4 min | round   600 | practice 0.180 | held back 0.308 | same click 63.7% | on hard steps 61.5%
+  4.0 min | round   700 | practice 0.164 | held back 0.298 | same click 64.4% | on hard steps 62.3%
+  4.1 min | round   701 | practice 0.116 | held back 0.299 | same click 64.0% | on hard steps 61.5%
+best: round 700, held back 0.298, same click 64.4%, on hard steps 62.3% | 2.80 rounds a second | most graphics memory 6.6 GB | ai_map_short_0.005.safetensors, 61 MB

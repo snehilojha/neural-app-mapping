@@ -1,32 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" role="img" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif">
-<title>The AI-only map finishes nearly as many tasks as the full map, in less than half the time. Finished: No map: 117, Short list: 104, Full text map: 136, AI-only map: 131. Seconds: No map: 0.62, Short list: 0.37, Full text map: 0.69, AI-only map: 0.29.</title>
-<rect width="860" height="330" fill="#ffffff"/>
-<text x="24.0" y="38.0" font-size="18" fill="#191919" font-weight="600" text-anchor="start">The AI-only map finishes nearly as many tasks as the full map, in less than half the time</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 372" width="860" height="372" role="img" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<title>About as many tasks finished as search or the full map, in much less time. Finished: No help: 63, No map: 117, Full text map: 136, Search: 137, AI-only map: 131. Seconds: No help: 0.40, No map: 0.62, Full text map: 0.61, Search: 1.12, AI-only map: 0.28.</title>
+<rect width="860" height="372" fill="#ffffff"/>
+<text x="24.0" y="38.0" font-size="18" fill="#191919" font-weight="600" text-anchor="start">About as many tasks finished as search or the full map, in much less time</text>
 <text x="150.0" y="82.0" font-size="14" fill="#191919" font-weight="600" text-anchor="start">Tasks finished, out of 200</text>
 <text x="150.0" y="101.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">more is better</text>
-<path d="M150,118 h153.9 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-153.9 z" fill="#b3b3b3"/>
-<text x="315.9" y="134.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">117</text>
-<text x="138.0" y="134.0" font-size="14" fill="#191919" font-weight="400" text-anchor="end">No map</text>
-<path d="M150,160 h136.4 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-136.4 z" fill="#b3b3b3"/>
-<text x="298.4" y="176.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">104</text>
-<text x="138.0" y="176.0" font-size="14" fill="#191919" font-weight="400" text-anchor="end">Short list</text>
+<path d="M150,118 h81.0 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-81.0 z" fill="#b3b3b3"/>
+<text x="243.1" y="134.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">63</text>
+<text x="138.0" y="134.0" font-size="14" fill="#191919" font-weight="400" text-anchor="end">No help</text>
+<path d="M150,160 h153.9 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-153.9 z" fill="#b3b3b3"/>
+<text x="315.9" y="176.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">117</text>
+<text x="138.0" y="176.0" font-size="14" fill="#191919" font-weight="400" text-anchor="end">No map</text>
 <path d="M150,202 h179.6 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-179.6 z" fill="#b3b3b3"/>
 <text x="341.6" y="218.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">136</text>
 <text x="138.0" y="218.0" font-size="14" fill="#191919" font-weight="400" text-anchor="end">Full text map</text>
-<path d="M150,244 h172.8 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-172.8 z" fill="#257de0"/>
-<text x="334.9" y="260.0" font-size="14" fill="#191919" font-weight="600" text-anchor="start">131</text>
-<text x="138.0" y="260.0" font-size="14" fill="#191919" font-weight="600" text-anchor="end">AI-only map</text>
-<line x1="150" y1="110" x2="150" y2="274" stroke="#d9d9d9"/>
+<path d="M150,244 h180.9 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-180.9 z" fill="#b3b3b3"/>
+<text x="342.9" y="260.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">137</text>
+<text x="138.0" y="260.0" font-size="14" fill="#191919" font-weight="400" text-anchor="end">Search</text>
+<path d="M150,286 h172.8 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-172.8 z" fill="#257de0"/>
+<text x="334.9" y="302.0" font-size="14" fill="#191919" font-weight="600" text-anchor="start">131</text>
+<text x="138.0" y="302.0" font-size="14" fill="#191919" font-weight="600" text-anchor="end">AI-only map</text>
+<line x1="150" y1="110" x2="150" y2="316" stroke="#d9d9d9"/>
 <text x="540.0" y="82.0" font-size="14" fill="#191919" font-weight="600" text-anchor="start">Seconds per task</text>
 <text x="540.0" y="101.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">less is better</text>
-<path d="M540,118 h173.6 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-173.6 z" fill="#b3b3b3"/>
-<text x="725.6" y="134.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">0.62</text>
-<path d="M540,160 h103.5 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-103.5 z" fill="#b3b3b3"/>
-<text x="655.5" y="176.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">0.37</text>
-<path d="M540,202 h193.8 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-193.8 z" fill="#b3b3b3"/>
-<text x="745.8" y="218.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">0.69</text>
-<path d="M540,244 h78.1 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-78.1 z" fill="#257de0"/>
-<text x="630.1" y="260.0" font-size="14" fill="#191919" font-weight="600" text-anchor="start">0.29</text>
-<line x1="540" y1="110" x2="540" y2="274" stroke="#d9d9d9"/>
-<text x="24.0" y="314.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">Qwen3 32B on one A100, 200 locked tasks in a saved copy of Windows Settings. Seconds are the model's own time.</text>
+<path d="M540,118 h72.6 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-72.6 z" fill="#b3b3b3"/>
+<text x="624.6" y="134.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">0.40</text>
+<path d="M540,160 h114.4 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-114.4 z" fill="#b3b3b3"/>
+<text x="666.4" y="176.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">0.62</text>
+<path d="M540,202 h113.7 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-113.7 z" fill="#b3b3b3"/>
+<text x="665.7" y="218.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">0.61</text>
+<path d="M540,244 h211.1 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-211.1 z" fill="#b3b3b3"/>
+<text x="763.1" y="260.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start">1.12</text>
+<path d="M540,286 h49.8 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-49.8 z" fill="#257de0"/>
+<text x="601.8" y="302.0" font-size="14" fill="#191919" font-weight="600" text-anchor="start">0.28</text>
+<line x1="540" y1="110" x2="540" y2="316" stroke="#d9d9d9"/>
+<text x="24.0" y="356.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">Qwen3 32B on one A100, 200 locked tasks in a saved copy of Windows Settings. Seconds are the model's own time.</text>
 </svg>

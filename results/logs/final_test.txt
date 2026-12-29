@@ -1,0 +1,49 @@
+{'map_tokens': {1: 0, 3: 10240, 4: 533, 5: 533}, 'getting_ready_seconds': {1: 0.46, 3: 2.86, 4: 1.32, 5: 0.2}, 'card': 'NVIDIA A100 80GB PCIe'}
+50 tasks done
+100 tasks done
+150 tasks done
+200 tasks done
+most graphics memory 70.3 GB
+
+all (200)
+  way 1 (no map     ): finished 117 = 58.5% | clicks 4.50 | ran out 39 | tokens 1086 | most filled 741 | seconds 0.618 | seconds per pick 0.112
+  way 3 (full map   ): finished 136 = 68.0% | clicks 2.96 | ran out 16 | tokens 326 | most filled 10472 | seconds 0.688 | seconds per pick 0.174
+  way 4 (short list ): finished 104 = 52.0% | clicks 3.60 | ran out 27 | tokens 391 | most filled 780 | seconds 0.374 | seconds per pick 0.081
+  way 5 (AI-only map): finished 131 = 65.5% | clicks 2.57 | ran out 7 | tokens 288 | most filled 774 | seconds 0.286 | seconds per pick 0.080
+  way 5 against way 3: -2.5 per 100 (likely -8.6 to +3.6), time -58%
+  way 5 against way 1: +7.0 per 100 (likely -0.3 to +14.3), time -54%
+  way 5 against way 4: +13.5 per 100 (likely +7.4 to +19.6), time -24%
+
+Super User (21)
+  way 1 (no map     ): finished   5 = 23.8% | clicks 6.57 | ran out 9 | tokens 1675 | most filled 460 | seconds 0.911 | seconds per pick 0.120
+  way 3 (full map   ): finished  15 = 71.4% | clicks 2.48 | ran out 1 | tokens 290 | most filled 10451 | seconds 0.592 | seconds per pick 0.170
+  way 4 (short list ): finished  12 = 57.1% | clicks 3.57 | ran out 2 | tokens 414 | most filled 770 | seconds 0.363 | seconds per pick 0.079
+  way 5 (AI-only map): finished  15 = 71.4% | clicks 2.67 | ran out 1 | tokens 315 | most filled 761 | seconds 0.289 | seconds per pick 0.079
+  way 5 against way 3: +0.0 per 100 (likely -18.7 to +18.7), time -51%
+  way 5 against way 1: +47.6 per 100 (likely +26.3 to +69.0), time -68%
+  way 5 against way 4: +14.3 per 100 (likely -5.7 to +34.2), time -20%
+
+Microsoft (31)
+  way 1 (no map     ): finished  18 = 58.1% | clicks 4.26 | ran out 6 | tokens 962 | most filled 476 | seconds 0.561 | seconds per pick 0.107
+  way 3 (full map   ): finished  20 = 64.5% | clicks 2.52 | ran out 1 | tokens 279 | most filled 10458 | seconds 0.612 | seconds per pick 0.174
+  way 4 (short list ): finished  20 = 64.5% | clicks 2.65 | ran out 1 | tokens 297 | most filled 764 | seconds 0.292 | seconds per pick 0.080
+  way 5 (AI-only map): finished  20 = 64.5% | clicks 2.39 | ran out 1 | tokens 271 | most filled 757 | seconds 0.269 | seconds per pick 0.079
+  way 5 against way 3: +0.0 per 100 (likely +0.0 to +0.0), time -56%
+  way 5 against way 1: +6.5 per 100 (likely -6.0 to +18.9), time -52%
+  way 5 against way 4: +0.0 per 100 (likely +0.0 to +0.0), time -8%
+
+search list (148)
+  way 1 (no map     ): finished  94 = 63.5% | clicks 4.25 | ran out 24 | tokens 1028 | most filled 741 | seconds 0.588 | seconds per pick 0.112
+  way 3 (full map   ): finished 101 = 68.2% | clicks 3.13 | ran out 14 | tokens 341 | most filled 10472 | seconds 0.718 | seconds per pick 0.174
+  way 4 (short list ): finished  72 = 48.6% | clicks 3.80 | ran out 24 | tokens 407 | most filled 780 | seconds 0.392 | seconds per pick 0.082
+  way 5 (AI-only map): finished  96 = 64.9% | clicks 2.59 | ran out 5 | tokens 288 | most filled 774 | seconds 0.289 | seconds per pick 0.080
+  way 5 against way 3: -3.4 per 100 (likely -11.2 to +4.4), time -60%
+  way 5 against way 1: +1.4 per 100 (likely -7.2 to +9.9), time -51%
+  way 5 against way 4: +16.2 per 100 (likely +8.5 to +24.0), time -26%
+
+THE RULES
+  PASS  1. as good as the full map: -2.5 per 100, needs -5 or better
+  PASS  2. really faster than no map: 54% less time, needs 20; +7.0 per 100, needs -5 or better
+  PASS  3. worth the training: +13.5 per 100 against the short list, needs +5
+ALL THREE PASS
+saved final_answers_32b.jsonl

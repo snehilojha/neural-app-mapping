@@ -1,0 +1,43 @@
+loaded after 1.2 min | 7596 steps to practice on, 549 held back | 1899 rounds of 16
+a lazy guess gets the same click 40.8% of the time, 28.1% on the start screen
+1.07 s a round | the whole job would take about 49 min | most graphics memory 99.1 GB
+  1.6 min | short round     0 | practice 0.000 | held back 1.049 | same click 71.2% | hard steps 67.7% | start screen 77.2%
+  2.7 min | short round   100 | practice 0.515 | held back 0.411 | same click 80.7% | hard steps 71.7% | start screen 87.7%
+  3.3 min | short round   150 | practice 0.397 | held back 0.406 | same click 80.9% | hard steps 73.5% | start screen 86.8%
+  3.4 min | first round     0 | practice 0.000 | held back 2.018 | same click 59.0% | hard steps 50.2% | start screen 57.0%
+  4.4 min | first round   100 | practice 0.770 | held back 0.563 | same click 74.3% | hard steps 65.5% | start screen 71.9%
+  5.0 min | first round   150 | practice 0.526 | held back 0.494 | same click 78.3% | hard steps 70.5% | start screen 78.9%
+going on with: short
+
+  5.6 min | short round   200 | practice 0.363 | held back 0.378 | same click 82.5% | hard steps 74.5% | start screen 86.0%
+  6.7 min | short round   300 | practice 0.320 | held back 0.346 | same click 80.9% | hard steps 74.2% | start screen 84.2%
+  7.7 min | short round   400 | practice 0.336 | held back 0.316 | same click 82.5% | hard steps 75.4% | start screen 86.0%
+  8.7 min | short round   500 | practice 0.289 | held back 0.320 | same click 83.2% | hard steps 79.4% | start screen 85.1%
+  9.7 min | short round   600 | practice 0.161 | held back 0.300 | same click 82.7% | hard steps 76.9% | start screen 82.5%
+ 10.7 min | short round   700 | practice 0.145 | held back 0.311 | same click 82.3% | hard steps 76.0% | start screen 81.6%
+ 11.7 min | short round   800 | practice 0.156 | held back 0.316 | same click 83.1% | hard steps 77.2% | start screen 80.7%
+ 12.6 min | short round   900 | practice 0.157 | held back 0.298 | same click 83.2% | hard steps 78.2% | start screen 83.3%
+ 13.2 min | short round   949 | practice 0.167 | held back 0.266 | same click 85.1% | hard steps 79.4% | start screen 86.0%
+
+167 held-back tasks:
+  short list : finished 85 | of the 67 never used to pick notes: 35 | clicks 3.68 | seconds 0.254
+  AI-only map: finished 107 | of the 67 never used to pick notes: 41 | clicks 2.71 | seconds 0.201
+the notes finish more than the short list, going on
+
+ 15.1 min | short round  1000 | practice 0.089 | held back 0.281 | same click 84.0% | hard steps 78.5% | start screen 86.0%
+ 16.0 min | short round  1100 | practice 0.089 | held back 0.279 | same click 82.9% | hard steps 76.9% | start screen 83.3%
+ 17.0 min | short round  1200 | practice 0.074 | held back 0.294 | same click 82.7% | hard steps 77.2% | start screen 82.5%
+ 18.0 min | short round  1300 | practice 0.077 | held back 0.280 | same click 83.8% | hard steps 79.4% | start screen 82.5%
+ 19.0 min | short round  1400 | practice 0.075 | held back 0.281 | same click 83.6% | hard steps 78.5% | start screen 85.1%
+ 20.0 min | short round  1500 | practice 0.057 | held back 0.287 | same click 82.7% | hard steps 78.2% | start screen 82.5%
+ 20.9 min | short round  1600 | practice 0.040 | held back 0.283 | same click 83.4% | hard steps 78.8% | start screen 82.5%
+ 21.9 min | short round  1700 | practice 0.044 | held back 0.282 | same click 83.4% | hard steps 78.5% | start screen 83.3%
+ 22.9 min | short round  1800 | practice 0.044 | held back 0.280 | same click 83.2% | hard steps 78.5% | start screen 82.5%
+ 23.9 min | short round  1899 | practice 0.041 | held back 0.280 | same click 83.8% | hard steps 79.1% | start screen 82.5%
+best notes: round 949, held back 0.266, 141 MB
+
+167 held-back tasks:
+  short list : finished 85 | of the 67 never used to pick notes: 35 | clicks 3.68 | seconds 0.240
+  AI-only map: finished 107 | of the 67 never used to pick notes: 41 | clicks 2.71 | seconds 0.195
+  full map   : finished 111 | of the 67 never used to pick notes: 46 | clicks 2.65 | seconds 0.321
+DONE after 26.0 min | most graphics memory 102.4 GB
