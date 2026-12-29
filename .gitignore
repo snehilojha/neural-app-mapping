@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+code/model/
+code/big/
+*.safetensors
+raw_pages.jsonl
+logs/

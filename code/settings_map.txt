@@ -1,0 +1,1140 @@
+Accessibility
+  - Text size -> Accessibility > Text size
+  - Visual effects -> Accessibility > Visual effects
+  - Mouse pointer and touch -> Accessibility > Mouse pointer and touch
+  - Text cursor -> Accessibility > Text cursor
+  - Magnifier -> Accessibility > Magnifier
+  - Color filters -> Accessibility > Color filters
+  - Screen tint -> Accessibility > Screen tint
+  - Contrast themes -> Accessibility > Contrast themes
+  - Narrator -> Accessibility > Narrator
+  - Audio -> Accessibility > Audio
+  - Hearing devices -> Accessibility > Hearing devices
+  - Captions -> Accessibility > Captions
+  - Speech -> Accessibility > Speech
+  - Keyboard -> Accessibility > Keyboard
+  - Mouse -> Accessibility > Mouse
+  - Eye control -> Accessibility > Eye control
+
+Accessibility > Audio
+  - Mono audio [switch]
+  - Flash my screen during audio notifications [choice]
+  - Sound -> System > Sound (same name, not checked)
+  - App volume and device preferences -> (not checked)
+  - Sound themes -> (opens another window)
+
+Accessibility > Captions
+  - Live captions [switch]
+  - Caption style [choice]
+  - Edit [button]
+  - Delete [button]
+  - Include screen reader audio [switch]
+
+Accessibility > Color filters
+  - Color filters [switch]
+  - Intensity [slider]
+  - Color Boost [slider]
+  - Reset intensity and color boost to defaults: Reset [button]
+  - Red-green (green weak, deuteranopia) [option]
+  - Red-green (red weak, protanopia) [option]
+  - Blue-yellow (tritanopia) [option]
+  - Grayscale [option]
+  - Grayscale inverted [option]
+  - Inverted [option]
+  - Keyboard shortcut for color filters [switch]
+  - Colors -> Personalization > Colors (same name, not checked)
+  - Themes -> Personalization > Themes (same name, not checked)
+
+Accessibility > Contrast themes
+  - Keyboard shortcut for contrast themes [switch]
+  - Notify me when I turn on contrast theme from the keyboard [tick box]
+  - Play a sound when I turn contrast theme on or off from the keyboard [tick box]
+  - Themes -> Personalization > Themes (same name, not checked)
+
+Accessibility > Eye control
+  - Eye control [switch]
+  - Privacy Statement -> (not checked)
+
+Accessibility > Hearing devices
+  - More about Bluetooth LE Audio hearing devices -> (not checked)
+  - Sound -> System > Sound (same name, not checked)
+  - App volume and device preferences -> (not checked)
+
+Accessibility > Keyboard
+  - Sticky keys -> (not checked)
+  - Sticky keys [switch]
+  - Filter keys -> (not checked)
+  - Filter keys [switch]
+  - Toggle keys [switch]
+  - Notify me when I turn on Sticky, Filter, or Toggle keys from the keyboard [tick box]
+  - Play a sound when I turn Sticky, Filter, or Toggle keys on or off from the keyboard [tick box]
+  - On-screen keyboard [switch]
+  - Underline access keys [switch]
+  - Keyboard device -> (not checked)
+  - Typing -> Time & language > Typing (same name, not checked)
+  - Language & region -> Time & language > Language & region (same name, not checked)
+
+Accessibility > Magnifier
+  - Magnifier [switch]
+  - Start Magnifier before sign-in [tick box]
+  - Start Magnifier after sign-in [tick box]
+  - Zoom increment [choice]
+  - Keyboard shortcut for Magnifier [switch]
+  - View -> (not checked)
+  - View [choice]
+  - More about Magnifier -> (not checked)
+  - Zoom each display independently [switch]
+  - Lock view shortcut [choice]
+  - Invert colors [switch]
+  - Smooth edges of images and text [switch]
+  - Contrast theme [switch]
+  - Manage contrast theme settings -> (not checked)
+  - Show touch bars when using a touchscreen device [switch]
+  - Reading shortcut [choice]
+  - Choose a voice [choice]
+  - Speed [slider]
+  - Add voices: Add [button]
+  - Text size -> Accessibility > Text size (same name, not checked)
+  - Display -> System > Display (same name, not checked)
+
+Accessibility > Mouse
+  - Snap to default button [switch]
+  - Hide pointer while typing [switch]
+  - Double click speed [slider]
+  - Click lock [switch]
+  - Amount of time mouse button needs to be down to lock [slider]
+  - Activate on hover [switch]
+  - Amount of time mouse needs to be over a window to activate it [slider]
+  - Move window to top when activating for mouse hover [tick box]
+  - Mouse keys [switch]
+  - Only use mouse keys when Num lock is on [tick box]
+  - Show the mouse keys icon on the taskbar [tick box]
+  - Hold the Ctrl key to speed up and the Shift key to slow down [tick box]
+  - Mouse keys speed [slider]
+  - Mouse keys acceleration [slider]
+  - Mouse pointer -> (not checked)
+  - Mouse -> Bluetooth & devices > Mouse (same name, not checked)
+
+Accessibility > Mouse pointer and touch
+  - Size [slider]
+  - Mouse indicator [switch]
+  - Mouse pointer trails [switch]
+  - Mouse pointer trails length [slider]
+  - Enable mouse pointer shadow [switch]
+  - Touch indicator [switch]
+  - Make the circle darker and larger [tick box]
+  - Mouse -> (not checked)
+  - Text cursor -> Accessibility > Text cursor (same name, not checked)
+  - Touchpad -> Bluetooth & devices > Touchpad (same name, not checked)
+  - Themes -> Personalization > Themes (same name, not checked)
+
+Accessibility > Narrator
+  - Narrator [switch]
+  - Start Narrator before sign-in [tick box]
+  - Start Narrator after sign-in [tick box]
+  - Keyboard shortcut for Narrator [switch]
+  - Open Narrator Home -> (not checked)
+  - Show Narrator Home when Narrator starts [tick box]
+  - What's new in Narrator -> (not checked)
+  - Complete guide to Narrator -> (not checked)
+  - Choose a voice [choice]
+  - Speed [slider]
+  - Pitch [slider]
+  - Volume [slider]
+  - Add voices: Add [button]
+  - Lower the volume of other apps when Narrator is speaking [switch]
+  - Narrator audio output device [choice]
+  - Verbosity level [choice]
+  - Emphasize formatted text [tick box]
+  - Read phonetically when reading by character [tick box]
+  - Pause slightly when reading punctuation [tick box]
+  - Read advanced details, like help text, on buttons and other controls [tick box]
+  - Change how capitalized text is read [choice]
+  - Context level for buttons and controls [choice]
+  - Read hints on how to interact with buttons and other controls [tick box]
+  - Tell me why actions can't be performed [tick box]
+  - Play sounds instead of announcements for common actions [tick box]
+  - Tell me details about buttons and other controls [choice]
+  - Letters, numbers, and punctuation [tick box]
+  - Words [tick box]
+  - Function keys [tick box]
+  - Arrow, Tab, and other navigation keys [tick box]
+  - Toggle keys, like Caps lock and Num lock [tick box]
+  - Shift, Alt, and other modifier keys [tick box]
+  - Narrator key [choice]
+  - Lock the Narrator key so I don’t have to press it for each command [tick box]
+  - On touch keyboards, activate keys when I lift my finger [switch]
+  - Read and interact with the screen using the mouse [switch]
+  - Keyboard layout [choice]
+  - More about Narrator keyboard layouts -> (not checked)
+  - Create a custom keyboard layout -> (not checked)
+  - Show the Narrator cursor [switch]
+  - Move my text cursor with the Narrator cursor as Narrator reads text [switch]
+  - Sync the Narrator cursor and system focus [switch]
+  - Navigation mode [choice]
+  - Math reading -> (not checked)
+  - Configure braille displays -> (not checked)
+  - Enable Narrator extensions [switch]
+  - Find and download new extensions on Narrator startup [tick box]
+  - Sync settings [button]
+  - Get image descriptions, page titles, and popular links [switch]
+  - Automatically send diagnostic and performance data [switch]
+
+Accessibility > Screen tint
+  - Show a color overlay on your display to reduce eye strain and improve viewing comfort [switch]
+  - Tint color [choice]
+  - View colors [button]
+  - Strength [slider]
+
+Accessibility > Speech
+  - Voice access [switch]
+  - Start voice access before you sign in to your PC [tick box]
+  - Start voice access after you sign in to your PC [tick box]
+  - Sound -> System > Sound (same name, not checked)
+
+Accessibility > Text cursor
+  - Text cursor indicator [switch]
+  - Size [slider]
+  - Recommended colors [choice]
+  - Choose another color [button]
+  - Here's a preview of your changes. Changes take effect only after you select Apply [slider]
+  - Apply [button]
+  - Mouse pointer and touch -> Accessibility > Mouse pointer and touch (same name, not checked)
+
+Accessibility > Text size
+  - Text size [slider]
+  - Apply [button]
+  - Display -> System > Display (same name, not checked)
+
+Accessibility > Visual effects
+  - Always show scrollbars [switch]
+  - Transparency effects [switch]
+  - Animation effects [switch]
+  - Open apps maximized [switch]
+  - Dismiss notifications after this amount of time [choice]
+  - Display -> System > Display (same name, not checked)
+  - Notifications -> (not checked)
+
+Apps
+  - Installed apps -> Apps > Installed apps
+  - Advanced app settings -> Apps > Advanced app settings
+  - Default apps -> Apps > Default apps
+  - Actions -> Apps > Actions
+  - Apps for websites -> Apps > Apps for websites
+  - Video playback -> Apps > Video playback
+  - Startup -> Apps > Startup
+  - Resume -> Apps > Resume
+
+Apps > Actions
+  - Learn how to get started with Actions -> (not checked)
+
+Apps > Advanced app settings
+  - Choose where to get apps [choice]
+  - Share across devices [section]
+  - Off [option]
+  - My devices only [option]
+  - Everyone nearby [option]
+  - Archive apps [switch]
+  - App execution aliases -> (not checked)
+  - Uninstall updates -> (not checked)
+  - How to install a program -> (not checked)
+
+Apps > Apps for websites
+
+Apps > Default apps
+  - Choose a default -> (not checked)
+  - Choose defaults by file type -> (not checked)
+  - Choose defaults by link type -> (not checked)
+  - Reset all default apps: Reset all default apps, Reset [button]
+
+Apps > Installed apps
+  - Search [text box]
+  - System components -> System > System components (same name, not checked)
+  - AI components -> System > AI components (same name, not checked)
+
+Apps > Resume
+  - Resume [switch]
+  - Mobile devices -> (not checked)
+  - Taskbar -> Personalization > Taskbar (same name, not checked)
+
+Apps > Startup
+
+Apps > Video playback
+  - Process video automatically to enhance it (depends on your device hardware) [switch]
+  - Save network bandwidth by playing video at a lower resolution [switch]
+  - Battery options [choice]
+  - HDR -> (not checked)
+  - Display -> System > Display (same name, not checked)
+  - Power & battery -> System > Power & battery (same name, not checked)
+
+Bluetooth & devices > AutoPlay
+  - Use AutoPlay for all media and devices [switch]
+  - Removable drive [choice]
+  - Memory card [choice]
+  - Default app settings -> (opens another window)
+
+Bluetooth & devices > Cameras
+  - Search for cameras [button]
+  - Camera privacy settings -> (not checked)
+
+Bluetooth & devices > Keyboard
+  - Keyboard character repeat delay [slider]
+  - Keyboard character repeat rate [slider]
+  - Customize Copilot key on keyboard [choice]
+  - Use the Print screen key to open screen capture [switch]
+  - Keyboard accessibility -> (not checked)
+  - Text input personalization -> (not checked)
+  - Dynamic Lighting -> Personalization > Dynamic Lighting (same name, not checked)
+  - Spelling, typing, & keyboard settings -> (not checked)
+
+Bluetooth & devices > Mouse
+  - Primary mouse button [choice]
+  - Mouse pointer speed [slider]
+  - Enhance pointer precision [switch]
+  - Roll the mouse wheel to scroll [choice]
+  - Lines to scroll at a time [slider]
+  - Scroll inactive windows when hovering over them [switch]
+  - Scrolling direction [choice]
+  - Mouse pointer and touch -> Accessibility > Mouse pointer and touch (same name, not checked)
+  - Accessibility mouse settings -> (not checked)
+  - Additional mouse settings -> (not checked)
+  - Multiple displays -> (not checked)
+
+Bluetooth & devices > Pen & Windows Ink
+  - Font [choice]
+  - Write with your fingertip [tick box]
+
+Bluetooth & devices > Touchpad
+  - Touchpad [switch]
+  - Leave touchpad on when a mouse is connected [tick box]
+  - Reset [button]
+  - Cursor speed [slider]
+  - Touchpad sensitivity [choice]
+  - Tap with a single finger to single-click [tick box]
+  - Tap with two fingers to right-click [tick box]
+  - Tap twice and drag to multi-select [tick box]
+  - Press the lower right corner of the touchpad to right-click [tick box]
+  - Right-click zone size [choice]
+  - Drag two fingers to scroll [tick box]
+  - Single-finger scrolling [choice]
+  - Edge scrolling [tick box]
+  - Accelerated scrolling [tick box]
+  - Scroll speed [slider]
+  - Scrolling direction [choice]
+  - Pinch to zoom [tick box]
+  - Zoom speed [slider]
+  - Swipes [choice]
+  - Taps [choice]
+  - More touchpad settings -> (opens another window)
+  - Advanced gestures -> (not checked)
+
+Bluetooth & devices > USB
+  - Connection notifications [switch]
+  - Show a notification if this PC is charging slowly over USB [switch]
+  - USB battery saver [switch]
+
+Gaming
+  - XBOX mode -> Gaming > XBOX mode
+  - Game Bar -> Gaming > Game Bar
+  - Captures -> Gaming > Captures
+  - Game Mode -> Gaming > Game Mode
+
+Gaming > Captures
+  - Open folder [button]
+  - Record what happened [switch]
+  - Max recording length [choice]
+  - Capture audio when recording a game [switch]
+  - Mute system and app audio when recording a game [tick box]
+  - Audio recording quality [choice]
+  - Microphone recording volume [slider]
+  - System recording volume [slider]
+  - Video frame rate [choice]
+  - Video quality [choice]
+  - Capture mouse cursor when recording a game [switch]
+  - Graphics -> System > Display > Graphics (same name, not checked)
+
+Gaming > Game Bar
+  - Allow your controller to open Game Bar [switch]
+  - Use View + Menu as Guide button in apps [switch]
+  - Graphics -> System > Display > Graphics (same name, not checked)
+
+Gaming > Game Mode
+  - Game Mode [switch]
+  - Graphics -> System > Display > Graphics (same name, not checked)
+
+Gaming > XBOX mode
+  - Enable XBOX mode [switch]
+  - Show XBOX mode in Task View [switch]
+  - Show accessibility control hints in Task View [switch]
+  - Game Bar -> Gaming > Game Bar (same name, not checked)
+
+Network & internet > Advanced network settings
+  - Bluetooth Network Connection [section]
+  - Disable [button]
+  - Rename [button]
+  - View additional properties -> (not checked)
+  - Edit [button]
+  - Ethernet [section]
+  - Wi-Fi [section]
+  - Advanced sharing settings -> (not checked)
+  - Data usage -> (not checked)
+  - Hardware and connection properties -> (not checked)
+  - Network reset -> (not checked)
+  - Windows Firewall -> (not checked)
+  - Internet options -> (not checked)
+
+Network & internet > Airplane mode
+  - Airplane mode [switch]
+
+Network & internet > Proxy
+  - Automatically detect settings [switch]
+  - Use setup script [section]
+  - Set up [button]
+  - Use a proxy server [section]
+
+Personalization
+  - Background -> Personalization > Background
+  - Colors -> Personalization > Colors
+  - Themes -> Personalization > Themes
+  - Dynamic Lighting -> Personalization > Dynamic Lighting
+  - Lock screen -> Personalization > Lock screen
+  - Text input -> Personalization > Text input
+  - Start -> Personalization > Start
+  - Taskbar -> Personalization > Taskbar
+  - Fonts -> Personalization > Fonts
+  - Device usage -> Personalization > Device usage
+
+Personalization > Background
+  - Personalize your background [choice]
+  - Choose a photo: Browse photos [button]
+  - Choose a fit for your desktop image [choice]
+  - Contrast themes -> Accessibility > Contrast themes (same name, not checked)
+
+Personalization > Colors
+  - Choose your mode [choice]
+  - Transparency effects [switch]
+  - Accent color [choice]
+  - Recent colors [choice]
+  - Windows colors [choice]
+  - View colors [button]
+  - Show accent color on Start and taskbar [switch]
+  - Show accent color on title bars and window borders [switch]
+  - Contrast themes -> Accessibility > Contrast themes (same name, not checked)
+
+Personalization > Device usage
+
+Personalization > Dynamic Lighting
+  - Use Dynamic Lighting on my devices [switch]
+  - Compatible apps in the foreground always control lighting [switch]
+  - Brightness [slider]
+  - Effects [choice]
+  - Effect speed [slider]
+  - Match my Windows accent color [switch]
+  - Main color [choice]
+  - Custom colors [section]
+
+Personalization > Fonts
+  - Get more fonts in the Microsoft Store -> (not checked)
+  - Adjust ClearType text -> (not checked)
+  - Find a character -> (not checked)
+  - Download fonts for all languages -> (not checked)
+  - Type here to search [text box]
+
+Personalization > Lock screen
+  - Personalize your lock screen [choice]
+  - Choose a photo: Browse photos [button]
+  - Get fun facts, tips, tricks, and more on your lock screen [tick box]
+  - Show the lock screen background picture on the sign-in screen [switch]
+  - Widgets [switch]
+  - Suggest widgets for your lock screen [switch]
+  - Screen timeout -> (not checked)
+  - Screen saver -> (not checked)
+
+Personalization > Start
+  - Pinned [switch]
+  - Recent [switch]
+  - Show recently added apps [tick box]
+  - Show recent and suggested files [tick box]
+  - Show tips and app recommendations [tick box]
+  - All [switch]
+  - Show most used apps (grid and list views only) [tick box]
+  - Start menu size [choice]
+  - Open Phone Link [button]
+  - Folders -> Personalization > Start > Folders
+  - Show account-related notifications [switch]
+  - Show recent items in jump lists and File Explorer [switch]
+  - Hide your name and profile picture on Start [switch]
+
+Personalization > Start > Folders
+  - Settings [switch]
+  - File Explorer [switch]
+  - Documents [switch]
+  - Downloads [switch]
+  - Music [switch]
+  - Pictures [switch]
+  - Videos [switch]
+  - Network [switch]
+  - Personal folder [switch]
+
+Personalization > Taskbar
+  - Search [choice]
+  - Task view [switch]
+  - Widgets [switch]
+  - Resume [switch]
+  - Emoji and more [choice]
+  - Pen Menu [switch]
+  - Touch keyboard [choice]
+  - Hidden icon menu [switch]
+  - Taskbar icon alignment [choice]
+  - Taskbar size [choice]
+  - Automatically hide the taskbar [tick box]
+  - Show badges on taskbar apps [tick box]
+  - Show flashing on taskbar apps [tick box]
+  - Show my taskbar on all displays [tick box]
+  - When using multiple displays, show my taskbar apps on [choice]
+  - Share any window from my taskbar [tick box]
+  - Select the far corner of the taskbar to show the desktop [tick box]
+  - Combine taskbar buttons and hide labels [choice]
+  - Combine taskbar buttons and hide labels on other taskbars [choice]
+  - Show smaller app icons [choice]
+  - Date & time -> Time & language > Date & time (same name, not checked)
+  - Notifications -> (not checked)
+
+Personalization > Text input
+  - Emoji and more, Windows key + period or semicolon [button]
+  - Voice typing, Windows key + H [button]
+  - Light [section]
+  - Dark [section]
+  - Color Pop [section]
+  - Black-white [section]
+  - Poppy Red [section]
+  - Ice Blue [section]
+  - Platinum [section]
+  - Tangerine Tides [section]
+  - Lilac River [section]
+  - Silky Dawn [section]
+  - Indigo Breeze [section]
+  - Pink-blue [section]
+  - Green-purple [section]
+  - Pink-orange [section]
+  - Blue-green [section]
+  - Add custom theme [button]
+  - Keyboard size [slider]
+  - Show key background [tick box]
+  - Key text size [choice]
+  - View your changes: Open keyboard [button]
+  - Keyboard device -> (not checked)
+  - Typing settings -> (not checked)
+
+Personalization > Themes
+  - Background [button]
+  - Color [button]
+  - Sounds [button]
+  - Mouse cursor [button]
+  - Save [button]
+  - Select a theme to apply [choice]
+  - Get more themes from the Microsoft Store: Browse themes [button]
+  - Desktop icon settings -> (not checked)
+  - Contrast themes -> Accessibility > Contrast themes (same name, not checked)
+
+Privacy & security
+  - Location -> Privacy & security > Location
+  - Camera -> Privacy & security > Camera
+  - Microphone -> Privacy & security > Microphone
+  - Windows Security -> Privacy & security > Windows Security
+  - Device encryption -> Privacy & security > Device encryption
+  - Passkeys -> Privacy & security > Passkeys
+  - Find my device -> (not checked)
+  - Recommendations & offers -> Privacy & security > Recommendations & offers
+  - Custom dictionary -> Privacy & security > Custom dictionary
+  - Account info -> Privacy & security > Account info
+  - Contacts -> Privacy & security > Contacts
+  - Calendar -> Privacy & security > Calendar
+  - Tasks -> Privacy & security > Tasks
+  - Search -> Privacy & security > Search
+  - Text and image generation -> Privacy & security > Text and image generation
+  - Screenshot borders -> Privacy & security > Screenshot borders
+  - Screenshots and screen recording -> Privacy & security > Screenshots and screen recording
+  - Voice activation -> Privacy & security > Voice activation
+  - Email -> Privacy & security > Email
+  - Messaging -> Privacy & security > Messaging
+  - Calls -> Privacy & security > Calls
+  - Call history -> Privacy & security > Call history
+  - Speech -> Privacy & security > Speech
+  - File system -> Privacy & security > File system
+  - Downloads -> Privacy & security > Downloads
+  - Documents -> Privacy & security > Documents
+  - Pictures -> Privacy & security > Pictures
+  - Music -> Privacy & security > Music
+  - Videos -> Privacy & security > Videos
+  - Diagnostics & feedback -> Privacy & security > Diagnostics & feedback
+  - App diagnostics -> Privacy & security > App diagnostics
+  - Notifications -> Privacy & security > Notifications
+  - Radios -> Privacy & security > Radios
+  - Other devices -> Privacy & security > Other devices
+
+Privacy & security > Account info
+  - Account info access [switch]
+  - Let apps access your account info [switch]
+
+Privacy & security > App diagnostics
+  - App diagnostic access [switch]
+  - Let apps access diagnostic info about your other apps [switch]
+
+Privacy & security > Automatic file downloads
+  - Allow [button]
+
+Privacy & security > Calendar
+  - Calendar access [switch]
+  - Let apps access your calendar [switch]
+
+Privacy & security > Call history
+  - Call history access [switch]
+  - Let apps access your call history [switch]
+
+Privacy & security > Calls
+  - Phone call access [switch]
+  - Let apps make phone calls [switch]
+
+Privacy & security > Camera
+  - Camera access [switch]
+  - Let apps access your camera [switch]
+  - Let desktop apps access your camera [switch]
+  - Camera device settings -> (not checked)
+  - Sign-in options and facial recognition -> (not checked)
+
+Privacy & security > Contacts
+  - Contacts access [switch]
+  - Let apps access your contacts [switch]
+
+Privacy & security > Custom dictionary
+  - Custom inking and typing dictionary [switch]
+  - My custom dictionary -> (not checked)
+
+Privacy & security > Device encryption
+  - Device encryption [switch]
+  - BitLocker drive encryption -> (opens another window)
+  - Find your BitLocker recovery key -> (opens another window)
+
+Privacy & security > Diagnostics & feedback
+  - Send optional diagnostic data [switch]
+  - Improve the language recognition and suggestion capabilities of Microsoft apps and services by sending optional inking and typing diagnostic data to Microsoft [switch]
+  - Turn on the Diagnostic Data Viewer (uses up to 1 GB of hard drive space) [switch]
+  - View my data in the Diagnostic Data Viewer: Open Diagnostic Data Viewer [button]
+  - Once you delete your data here, we start removing copies from our systems: Delete [button]
+  - Feedback frequency [choice]
+
+Privacy & security > Documents
+  - Documents library access [switch]
+  - Let apps access your documents library [switch]
+
+Privacy & security > Downloads
+  - Downloads folder access [switch]
+  - Let apps access your downloads folder [switch]
+
+Privacy & security > Email
+  - Email access [switch]
+  - Let apps access your email [switch]
+
+Privacy & security > File system
+  - File system access [switch]
+  - Let apps access your file system [switch]
+  - Reset file permissions on isolated Win32 applications [section]
+
+Privacy & security > Location
+  - Location services [section]
+  - Let apps access your location [switch]
+  - Let desktop apps access your location [switch]
+  - Set default [button]
+  - Allow location override [switch]
+
+Privacy & security > Messaging
+  - Messaging access [switch]
+  - Let apps read messages [switch]
+
+Privacy & security > Microphone
+  - Microphone access [switch]
+  - Let apps access your microphone [switch]
+  - Let desktop apps access your microphone [switch]
+
+Privacy & security > Music
+  - Allow access to music libraries on this device [switch]
+  - Allow apps to access your music library [switch]
+
+Privacy & security > Notifications
+  - Notification access [switch]
+  - Let apps access your notifications [switch]
+
+Privacy & security > Other devices
+  - Communicate with unpaired devices [switch]
+
+Privacy & security > Passkeys
+  - Passkey autofill access [switch]
+
+Privacy & security > Pictures
+  - Pictures library access [switch]
+  - Let apps access your pictures library [switch]
+
+Privacy & security > Radios
+  - Radio control access [switch]
+  - Let apps control device radios [switch]
+
+Privacy & security > Recommendations & offers
+  - Personalized offers [switch]
+  - Allow websites to access my language list [switch]
+  - Improve Start and search results [switch]
+  - Show notifications in Settings [switch]
+  - Recommendations and offers in Settings [switch]
+  - Advertising ID [switch]
+
+Privacy & security > Screenshot borders
+  - Screenshot border settings access [switch]
+  - Let apps turn off the screenshot border [switch]
+  - Let desktop apps turn off the screenshot border [switch]
+
+Privacy & security > Screenshots and screen recording
+  - Screenshots and screen recording access [switch]
+  - Let apps take screenshots and record the screen [switch]
+  - Let desktop apps take screenshots and record the screen [switch]
+
+Privacy & security > Search
+  - Search history [switch]
+  - Clear device search history [section]
+  - Web Searches [switch]
+  - Microsoft Store [switch]
+  - Microsoft account [switch]
+  - Work or School account [switch]
+  - Automatically find additional relevant locations [switch]
+  - Remove all automatically added search folders: Remove [button]
+  - These folders won’t be included when searching your PC​: Add an excluded folder [button]
+  - Manage accounts on this device -> (not checked)
+  - Personalize Windows Search on the taskbar -> (not checked)
+  - Advanced indexing options -> (not checked)
+  - Indexer troubleshooter -> (not checked)
+
+Privacy & security > Speech
+  - If you turn off online speech recognition, you won’t be able to use apps that use Microsoft’s online speech recognition technology [switch]
+
+Privacy & security > Tasks
+  - Tasks access [switch]
+  - Let apps access your tasks [switch]
+
+Privacy & security > Text and image generation
+  - Text and image generation [switch]
+  - Let apps use Text and image generation [switch]
+
+Privacy & security > Videos
+  - Videos library access [switch]
+  - Let apps access your videos library [switch]
+
+Privacy & security > Voice activation
+  - Microphone -> Privacy & security > Microphone (same name, not checked)
+  - Let apps access voice activation services [switch]
+  - Let apps use voice activation when device is locked [switch]
+  - Assign a default app for headset button [choice]
+
+Privacy & security > Windows Security
+  - Open Windows Security [button]
+  - Protection areas [section]
+  - Virus & threat protection [section]
+  - Account protection [section]
+  - Firewall & network protection [section]
+  - App & browser control [section]
+  - Device security [section]
+  - Device performance & health [section]
+  - Family options [section]
+
+System
+  - Display -> System > Display
+  - Sound -> System > Sound
+  - Notifications -> System > Notifications
+  - Focus -> System > Focus
+  - Power & battery -> System > Power & battery
+  - Storage -> System > Storage
+  - Share -> System > Share
+  - Multitasking -> System > Multitasking
+  - Advanced -> System > Advanced
+  - Activation -> System > Activation
+  - Troubleshoot -> System > Troubleshoot
+  - Recovery -> System > Recovery
+  - Projecting to this PC -> System > Projecting to this PC
+  - Remote Desktop -> System > Remote Desktop
+  - Clipboard -> System > Clipboard
+  - System components -> System > System components
+  - AI components -> System > AI components
+  - Optional features -> System > Optional features
+  - About -> System > About
+
+System > AI components
+  - System components -> System > System components (same name, not checked)
+  - Installed apps -> Apps > Installed apps (same name, not checked)
+
+System > About
+  - Rename this PC [button]
+  - Domain or workgroup -> (opens another window)
+  - System protection -> (opens another window)
+  - Advanced system settings -> (opens another window)
+  - Find programs to trade-in, sell, or donate your PC -> (opens another window)
+  - Find programs to recycle your PC -> (opens another window)
+  - Product key and activation -> (not checked)
+  - Remote Desktop -> System > Remote Desktop (same name, not checked)
+  - Device Manager -> (opens another window)
+  - BitLocker -> (opens another window)
+  - Storage -> System > Storage (same name, not checked)
+
+System > Activation
+  - Change product key [section]
+
+System > Advanced
+  - End task [switch]
+  - Run dialog [switch]
+  - File Explorer -> (not checked)
+  - Enable long paths [switch]
+  - Remote Desktop -> System > Remote Desktop (same name, not checked)
+  - Virtual Workspaces -> (not checked)
+  - Terminal [choice]
+  - Change execution policy to allow local PowerShell scripts to run without signing [switch]
+  - Enable sudo [switch]
+  - Configure how sudo runs applications [choice]
+  - Developer Mode [switch]
+  - Device Portal [section]
+  - Restrict to loopback connections only [switch]
+  - Authentication [switch]
+  - Provide a username and password: Edit [button]
+  - Device discovery [section]
+  - Number of paired devices [section]
+  - Pair [button]
+  - Unpair all [button]
+  - Create a Dev Drive -> (not checked)
+  - Control antivirus behavior -> (not checked)
+
+System > Clipboard
+  - Clipboard history [switch]
+  - Clipboard history across your devices [switch]
+
+System > Display
+  - Identify [button]
+  - Multiple displays [choice]
+  - Make this my main display [tick box]
+  - Remember window locations based on monitor connection [tick box]
+  - Minimize windows when a monitor is disconnected [tick box]
+  - Ease cursor movement between displays [tick box]
+  - Detect other display: Detect [button]
+  - Connect to a wireless display: Connect [button]
+  - Night light -> System > Display > Night light
+  - Night light [switch]
+  - Color profile [section]
+  - Scale [choice]
+  - Display resolution [choice]
+  - Display orientation [choice]
+  - Advanced display -> (not checked)
+  - Graphics -> System > Display > Graphics
+  - Screen tint -> Accessibility > Screen tint (same name, not checked)
+  - Position of on-screen indicators -> (not checked)
+
+System > Display > Graphics
+  - Auto HDR [switch]
+  - Optimizations for windowed games [switch]
+  - Hardware-accelerated GPU scheduling [switch]
+  - Search box, Search this list [text box]
+  - Add desktop app [button]
+  - Add Microsoft Store app [button]
+  - GPU preference [choice]
+  - Reset [button]
+
+System > Display > Night light
+  - Turn on now [button]
+  - Strength [slider]
+  - Schedule night light [switch]
+
+System > Focus
+  - Decrease duration [button]
+  - Increase duration [button]
+  - Show the timer in the Clock app [tick box]
+  - Hide badges on taskbar apps [tick box]
+  - Hide flashing on taskbar apps [tick box]
+  - Turn on do not disturb [tick box]
+  - More about focus -> (not checked)
+  - Notifications -> (not checked)
+
+System > Multitasking
+  - Snap windows [switch]
+  - When I snap a window, suggest what I can snap next to it [tick box]
+  - Show snap layouts when I hover over a window's maximize button [tick box]
+  - Show snap layouts when I drag a window to the top of my screen [tick box]
+  - Show my snapped windows when I hover over taskbar apps, in Task View, and when I press Alt+Tab [tick box]
+  - When I drag a window, let me snap it without dragging all the way to the screen edge [tick box]
+  - Show tabs from apps when snapping or pressing Alt+Tab [choice]
+  - On the taskbar, show all the open windows [choice]
+  - Show all open windows when I press Alt+Tab [choice]
+  - Title bar window shake [switch]
+
+System > Notifications
+  - Notifications [switch]
+  - Allow notifications to play sounds [tick box]
+  - Show notifications on the lock screen [tick box]
+  - Show reminders and incoming VoIP calls on the lock screen [tick box]
+  - Show notification bell icon [tick box]
+  - Do not disturb [switch]
+  - During these times [tick box]
+  - Turn on [section]
+  - Turn off [section]
+  - Repeat style [choice]
+  - When duplicating your display (priority notification banners are also hidden) [tick box]
+  - When playing a game [tick box]
+  - When using an app in full-screen mode (priority notification banners are also hidden) [tick box]
+  - For the first hour after a Windows feature update [tick box]
+  - Set priority notifications [section]
+  - Focus -> System > Focus (same name, not checked)
+  - Suggest ways to get the most out of Windows and finish setting up this device [tick box]
+  - Get tips and suggestions when using Windows [tick box]
+  - Position of on-screen indicators [choice]
+
+System > Optional features
+  - View or edit optional features: View features [button]
+  - Optional features history: See history [button]
+  - More Windows features -> (not checked)
+
+System > Power & battery
+  - Energy recommendations -> System > Power & battery > Energy recommendations
+  - Plugged in [choice]
+  - On battery [choice]
+  - Screen, sleep, & hibernate timeouts [section]
+  - Turn my screen off after [choice]
+  - Make my device sleep after [choice]
+  - Battery percentage [switch]
+  - Always use energy saver [switch]
+  - Lower screen brightness when using energy saver [switch]
+  - Search [text box]
+  - Lid, power & sleep button controls [section]
+  - Pressing the power button will make my PC [choice]
+  - Pressing the sleep button will make my PC [choice]
+  - Closing the lid will make my PC [choice]
+
+System > Power & battery > Energy recommendations
+  - Apply all [button]
+  - Set the power mode for best energy efficiency: Apply [button]
+  - Turn on Dark Mode -> (not checked)
+  - Set the screen brightness for best energy efficiency -> (not checked)
+  - Put my device to sleep after 3 minutes: Apply [button]
+  - Turn off my screen after 3 minutes: Apply [button]
+  - Turn off HDR to conserve energy -> (not checked)
+  - Lower your refresh rate to 60 Hz to conserve energy: Apply [button]
+  - Turn off my screen saver -> (not checked)
+  - Stop USB devices when my screen is off to help save battery -> (not checked)
+
+System > Projecting to this PC
+  - Some Windows and Android devices can project to this PC when you say it’s OK [choice]
+  - Ask to project to this PC [choice]
+  - Require PIN for pairing [choice]
+  - This PC can be discovered for projection only when it’s plugged into a power source [switch]
+
+System > Recovery
+  - Fix problems without resetting your PC -> (not checked)
+  - Fix problems using Windows Update: Reinstall now [button]
+  - Reset this PC: Reset PC [button]
+  - Advanced startup: Restart now [button]
+  - Quick machine recovery -> (not checked)
+  - Point-in-time restore: View or edit [button]
+  - Rebuild this PC: Rebuild PC [button]
+
+System > Remote Desktop
+
+System > Share
+  - Off [option]
+  - My devices only [option]
+  - Everyone nearby [option]
+  - Save files I receive to: Change [button]
+  - Show me suggested apps in share surfaces [switch]
+  - Privacy Statement -> (not checked)
+
+System > Sound
+  - Pair a new output device: Add device [button]
+  - Adjust the output volume [slider]
+  - Mono audio [switch]
+  - Pair a new input device: Add device [button]
+  - Adjust the input volume [slider]
+  - All sound devices -> System > Sound > All sound devices
+  - Volume mixer -> System > Sound > Volume mixer
+  - More sound settings -> (opens another window)
+  - Position of on-screen indicators -> (not checked)
+
+System > Sound > All sound devices
+
+System > Sound > Properties
+  - Audio: Don't allow [button]
+  - Is default for audio [choice]
+  - Adjust the input volume [slider]
+  - Microphone test: Start test [button]
+  - Test mode for microphone audio processing [choice]
+  - Audio enhancements [choice]
+  - Audio [section]
+  - Don't allow [button]
+  - Adjust the output volume [slider]
+  - Adjust left audio balance [slider]
+  - Adjust right audio balance [slider]
+  - Audio enhancements [section]
+  - Spatial sound [choice]
+
+System > Sound > Volume mixer
+  - Adjust the output volume [slider]
+  - Output device [choice]
+  - Input device [choice]
+  - Reset sound devices and volumes for all apps to the recommended defaults: Reset [button]
+
+System > Storage
+  - Storage Sense [switch]
+  - Storage used on other drives -> (not checked)
+  - Where new content is saved -> System > Storage > Where new content is saved
+  - Storage Spaces -> (not checked)
+  - Disks & volumes -> System > Storage > Disks & volumes
+  - Backup options -> (not checked)
+  - Drive optimization -> (opens another window)
+
+System > Storage > Cleanup recommendations
+  - Clean up temporary files [button]
+  - Select or unselect all files from Older files [tick box]
+  - Select or unselect all files from Recent files [tick box]
+  - Clean up large or unused files [button]
+
+System > Storage > Disks & volumes
+  - Create a virtual hard disk (VHD) [section]
+  - Create a Dev Drive: Create Dev Drive [button]
+
+System > Storage > Storage Sense
+  - Keep Windows running smoothly by automatically cleaning up temporary system and app files [tick box]
+  - Storage Sense runs when disk space is low [switch]
+  - Run Storage Sense [choice]
+  - Delete files in my recycle bin if they have been there for over: [choice]
+  - Delete files in my Downloads folder if they haven’t been opened for more than: [choice]
+  - Run Storage Sense now [button]
+
+System > Storage > Where new content is saved
+  - New apps will save to: [choice]
+  - New documents will save to: [choice]
+  - New music will save to: [choice]
+  - New photos and videos will save to: [choice]
+  - New movies and TV shows will save to: [choice]
+
+System > System components
+  - Search system components [text box]
+  - Installed apps -> Apps > Installed apps (same name, not checked)
+  - AI components -> System > AI components (same name, not checked)
+
+System > Troubleshoot
+  - Recommended troubleshooter preferences [choice]
+  - Recommended troubleshooter history -> (not checked)
+  - Other troubleshooters -> (not checked)
+
+Time & language
+  - Date & time -> Time & language > Date & time
+  - Language & region -> Time & language > Language & region
+  - Typing -> Time & language > Typing
+  - Speech -> Time & language > Speech
+
+Time & language > Date & time
+  - Set time zone automatically [switch]
+  - Set time automatically [switch]
+  - Show time and date in the System tray [switch]
+  - Show seconds in system tray clock (uses more power) [tick box]
+  - Additional clock 1: Change [button]
+  - Additional clock 2: Change [button]
+  - Change the date and time format -> (not checked)
+  - Show time in Notification Center [switch]
+  - Sync now [button]
+  - Change the time server: Change [button]
+  - Show additional calendars in the taskbar [choice]
+  - Language & region -> Time & language > Language & region (same name, not checked)
+
+Time & language > Language & region
+  - Windows display language [choice]
+  - Language for non-Unicode programs [choice]
+  - Beta: Use Unicode UTF-8 for worldwide language support [switch]
+  - Add a language [button]
+  - Country or region [choice]
+  - Regional format [choice]
+  - Number format -> (not checked)
+  - Currency format -> (not checked)
+  - Date & time format -> (not checked)
+  - Copy current user settings to welcome screen and system accounts: Copy [button]
+  - Copy current user settings to new user accounts: Copy [button]
+  - Date & time -> Time & language > Date & time (same name, not checked)
+  - Typing -> Time & language > Typing (same name, not checked)
+  - Windows Backup -> (not checked)
+
+Time & language > Speech
+  - Choose the language you speak with your device [choice]
+  - Recognize non-native accents for this language [tick box]
+  - Choose a voice [choice]
+  - Voice speed [slider]
+  - Preview voice [button]
+  - Speech privacy settings -> (opens another window)
+
+Time & language > Typing
+  - Play key sounds as I type [tick box]
+  - Capitalize the first letter of each sentence [tick box]
+  - Add a period after I double-tap the Spacebar [tick box]
+  - Show the voice typing mic button [tick box]
+  - Show the touch keyboard [choice]
+  - Show text suggestions when typing on the physical keyboard [switch]
+  - Multilingual text suggestions [switch]
+  - Autocorrect misspelled words [switch]
+  - Highlight misspelled words [switch]
+  - Typing insights -> (not checked)
+  - Advanced keyboard settings -> (not checked)
+  - Language & region -> Time & language > Language & region (same name, not checked)
+  - Custom dictionary -> Privacy & security > Custom dictionary (same name, not checked)
+  - Text cursor -> Accessibility > Text cursor (same name, not checked)
+
+Windows Update
+  - Check for updates [button]
+  - Get the latest updates as soon as they're available [switch]
+  - Pause updates -> (not checked)
+  - Pick a date [button]
+  - Update history -> Windows Update > Update history
+  - Advanced options -> Windows Update > Advanced options
+  - Windows Insider Program -> Windows Update > Windows Insider Program
+
+Windows Update > Advanced options
+  - Receive updates for other Microsoft products [switch]
+  - Get me up to date [switch]
+  - Download updates over metered connections [switch]
+  - Notify me when a restart is required to finish updating [switch]
+  - Active hours [section]
+  - Adjust active hours [choice]
+  - Optional updates -> Windows Update > Optional updates (same name, not checked)
+  - Delivery Optimization -> Windows Update > Delivery Optimization (same name, not checked)
+  - Recovery -> System > Recovery (same name, not checked)
+  - Restart apps -> (not checked)
+  - Configured update policies -> (not checked)
+
+Windows Update > Delivery Optimization
+  - Allow downloads from other devices [switch]
+  - Allow downloads from: [section]
+  - Devices on my local network [option]
+  - Devices on the internet and my local network [option]
+  - Download options [choice]
+  - Background limit as a % [tick box]
+  - Background limit as a % [text box]
+  - Foreground limit as a % [tick box]
+  - Foreground limit as a % [text box]
+  - Limit as a % of measured bandwidth [switch]
+  - Limit as a % of measured upload bandwidth [slider]
+  - Monthly upload limit (GB) [text box]
+
+Windows Update > Optional updates
+  - Windows updates [section]
+  - Driver updates [section]
+  - Download & install [button]
+
+Windows Update > Update history
+  - Feature Updates [section]
+  - Quality Updates [section]
+  - Driver Updates [section]
+  - Definition Updates [section]
+  - Other Updates [section]
+  - Uninstall updates -> (not checked)
+  - Recovery [section]
+
+Windows Update > Windows Insider Program
+  - Get started [button]

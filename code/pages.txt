@@ -1,0 +1,254 @@
+# Settings pages to read. Lines starting with # are skipped.
+# Links are from https://learn.microsoft.com/en-us/windows/apps/develop/launch/launch-settings
+
+# Main menu pages
+menu:System
+menu:Personalization
+menu:Apps
+menu:Time & language
+menu:Gaming
+menu:Accessibility
+menu:Privacy & security
+menu:Windows Update
+
+# Pages with a link
+about
+activation
+apps-volume
+appsfeatures
+appsfeatures-app
+appsforwebsites
+autoplay
+batterysaver
+batterysaver-settings
+batterysaver-usagedetails
+camera
+clipboard
+colors
+controlcenter
+defaultapps
+defaultbrowsersettings
+delivery-optimization
+delivery-optimization-activity
+delivery-optimization-advanced
+developers
+deviceencryption
+devices-touch
+devices-touchpad
+devicestyping-hwkbtextsuggestions
+deviceusage
+disksandvolumes
+display
+display-advanced
+display-advancedgraphics
+display-advancedgraphics-default
+easeofaccess-audio
+easeofaccess-closedcaptioning
+easeofaccess-colorfilter
+easeofaccess-cursor
+easeofaccess-display
+easeofaccess-eyecontrol
+easeofaccess-hearingaids
+easeofaccess-highcontrast
+easeofaccess-keyboard
+easeofaccess-magnifier
+easeofaccess-mouse
+easeofaccess-mousepointer
+easeofaccess-narrator
+easeofaccess-speechrecognition
+easeofaccess-visualeffects
+energyrecommendations
+fonts
+gaming-fullscreen
+gaming-gamebar
+gaming-gamedvr
+gaming-gamemode
+keyboard
+keyboard-advanced
+lockscreen
+maps
+maps-downloadmaps
+mousetouchpad
+multitasking
+network-advancedsettings
+network-airplanemode
+network-proxy
+nightlight
+notifications
+optionalfeatures
+pen
+pen-button
+personalization
+personalization-background
+personalization-colors
+personalization-lighting
+personalization-navbar
+personalization-start
+personalization-start-places
+personalization-textinput
+personalization-textinput-copilot-hardwarekey
+personalization-touchkeyboard
+powersleep
+presence
+privacy
+privacy-accessoryapps
+privacy-accountinfo
+privacy-activityhistory
+privacy-advertisingid
+privacy-appdiagnostics
+privacy-automaticfiledownloads
+privacy-backgroundapps
+privacy-backgroundspatialperception
+privacy-broadfilesystemaccess
+privacy-calendar
+privacy-callhistory
+privacy-contacts
+privacy-customdevices
+privacy-documents
+privacy-downloadsfolder
+privacy-email
+privacy-eyetracker
+privacy-feedback
+privacy-general
+privacy-graphicscaptureprogrammatic
+privacy-graphicscapturewithoutborder
+privacy-location
+privacy-messaging
+privacy-microphone
+privacy-motion
+privacy-musiclibrary
+privacy-notifications
+privacy-phonecalls
+privacy-pictures
+privacy-radios
+privacy-speech
+privacy-speechtyping
+privacy-tasks
+privacy-videos
+privacy-voiceactivation
+privacy-webcam
+proximity
+quiethours
+quietmomentsgame
+quietmomentspresentation
+quietmomentsscheduled
+recovery
+regionformatting
+regionlanguage
+remotedesktop
+savelocations
+screenrotation
+search
+search-moredetails
+search-permissions
+sound
+sound-defaultinputproperties
+sound-defaultoutputproperties
+sound-devices
+sound-properties
+speech
+startupapps
+storagepolicies
+storagerecommendations
+storagesense
+taskbar
+themes
+troubleshoot
+typing
+usb
+videoplayback
+windowsdefender
+windowsinsider
+windowsupdate
+windowsupdate-activehours
+windowsupdate-history
+windowsupdate-optionalupdates
+windowsupdate-options
+windowsupdate-restartoptions
+
+# SKIPPED: these can start something, not just open a page
+# easeofaccess-narrator-isautostartenabled
+# mobile-devices-addphone
+# mobile-devices-addphone-direct
+# multitasking-sgupdate
+# project
+# provisioning
+# signinoptions-launchfaceenrollment
+# signinoptions-launchfingerprintenrollment
+# signinoptions-launchpinenrollment
+# signinoptions-launchsecuritykeyenrollment
+# wifi-provisioning
+# windowsinsider-optin
+# windowsupdate-action
+# windowsupdate-seekerondemand
+# workplace-provisioning
+# workplace-repairtoken
+
+# SKIPPED: personal pages (accounts, networks, your devices)
+# assignedaccess
+# backup
+# bluetooth
+# connecteddevices
+# crossdevice
+# emailandaccounts
+# family-group
+# findmydevice
+# mobile-devices
+# network-cellular
+# network-dialup
+# network-directaccess
+# network-ethernet
+# network-mobilehotspot
+# network-status
+# network-vpn
+# network-wifi
+# network-wifisettings
+# otherusers
+# phone
+# printers
+# signinoptions
+# signinoptions-dynamiclock
+# sync
+# windowsanywhere
+# workplace
+# yourinfo
+
+# SKIPPED: hardware or languages this laptop is unlikely to have, or repeats
+# dateandtime
+# easeofaccess-colorfilter-adaptivecolorlink
+# easeofaccess-colorfilter-bluelightlink
+# extras
+# gaming-trueplay
+# holographic-audio
+# holographic-headset
+# holographic-management
+# holographic-startupandesktop
+# personalization-glance
+# privacy-holographic-environment
+# regionlanguage-bpmfime
+# regionlanguage-cangjieime
+# regionlanguage-chsime-pinyin
+# regionlanguage-chsime-pinyin-domainlexicon
+# regionlanguage-chsime-pinyin-keyconfig
+# regionlanguage-chsime-pinyin-udp
+# regionlanguage-chsime-wubi
+# regionlanguage-chsime-wubi-udp
+# regionlanguage-jpnime
+# regionlanguage-korime
+# regionlanguage-quickime
+# tabletmode
+# wheel
+
+# Pages without a link, opened from the list on a main menu page
+row:System > Share
+row:System > Projecting to this PC
+row:System > System components
+row:System > AI components
+row:Apps > Installed apps
+row:Apps > Advanced app settings
+row:Apps > Actions
+row:Apps > Resume
+row:Accessibility > Screen tint
+row:Privacy & security > Passkeys
+row:Privacy & security > Text and image generation
+row:Time & language > Date & time
