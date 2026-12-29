@@ -8,19 +8,22 @@ I tested it with Qwen3 32B on a saved copy of Windows Settings, using lists of b
 1. **A map of the app helps.** I first made a text map: every page and what is on it. With no map, the model finished 117 of 200 tasks.
    With the full text map it finished 136, and with a simple word search over that map 137.
 2. **The AI-only map is much faster.** It is the same map, trained into the small file. It finished 131, **too close to 136 and 137 to tell
-   apart**. It takes **75% less time per task than search, and 54% less than the full text map.**
+   apart**. It takes **75% less time per task than search, and 54% less than the full text map.** It also reads 87% fewer tokens per task than
+   search.
 
 ![Tasks finished and seconds per task for the five ways](chart.svg)
 
-| | Finished | Clicks per task | Tokens read per task | Seconds per task |
-|---|---|---|---|---|
-| No help: only the name of the page it is on | 63 of 200 | 4.47 | 407 | 0.40 |
-| No map: reads the whole screen | 117 of 200 | 4.50 | 1,086 | 0.62 |
-| Full text map | 136 of 200 | 2.96 | 326 \* | 0.61 |
-| Search: finds 10 pages of the text map, then clicks | 137 of 200 | 4.15 | 2,236 | 1.12 |
-| **AI-only map** | **131 of 200** | **2.57** | **288** \* | **0.28** |
+| | Finished, of 200 | Clicks per task | Tokens read per task | Context fill | Seconds per task | GPU price per 1,000 tasks |
+|---|---|---|---|---|---|---|
+| No help: only the name of the page it is on | 63 | 4.47 | 407 | 182 | 0.40 | $0.30 |
+| No map: reads the whole screen | 117 | 4.50 | 1,086 | 370 | 0.62 | $0.46 |
+| Full text map | 136 | 2.96 | 326 \* | 10,430 | 0.61 | $0.46 |
+| Search: finds 10 pages of the text map, then clicks | 137 | 4.15 | 2,236 | 1,593 | 1.12 | $0.84 |
+| **AI-only map** | **131** | **2.57** | **288** \* | **721** | **0.28** | **$0.21** |
 
 \* The map itself is not counted here. It is read once and kept: about 10,240 tokens for the text map, 536 notes for the AI-only map.
+**Context fill** does count it: the most tokens and notes the model had to hold at once, averaged over the tasks. **Price** is the model's own time on
+an A100 at $2.69 an hour. Training the map ($3.62, once) is not in it.
 
 ## When is it worth it?
 
@@ -34,6 +37,8 @@ The whole project, with every test, cost $6.53.
 
 A real question from Super User: **"Windows 11 pen drawing over controls instead of interacting with them"**
 
+![The clicks of the pen task on a map of the app, with no map and with the AI-only map](one_task.svg)
+
 - **No map:** Accessibility → Mouse → Mouse pointer → … It stopped on the wrong page after 6 clicks.
 - **Search, full text map and AI-only map:** Bluetooth & devices → Pen & Windows Ink. All three got there in 2 clicks, in 0.67, 0.46 and 0.23 seconds.
 
@@ -44,6 +49,8 @@ other way round.
 
 When a language model reads text, it keeps notes on every token: a key and a value in each layer (the KV cache). A
 10,000-token map means carrying 10,000 of these notes through every click. So I trained a much smaller set to do the same job.
+
+![How the AI-only map is made and used, in three steps](how_it_works.svg)
 
 1. **Start** from the notes the model makes when it reads a short list of page names (536 of them).
 2. **Practise.** The model wrote its own practice tasks from the full map. It then did them *with* the full map, and I saved how it

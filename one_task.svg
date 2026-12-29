@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 646" width="860" height="646" role="img" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<title>One real task: Windows 11 pen drawing over controls instead of interacting with them. With no map the model wandered and stopped on the wrong page after 6 clicks and 0.93 seconds. With the AI-only map it reached Bluetooth &amp; devices &gt; Pen &amp; Windows Ink in 2 clicks and 0.23 seconds.</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker></defs>
+<style>@media (prefers-reduced-motion: no-preference){@keyframes m1{0%,8.67%{opacity:0}9.07%,100%{opacity:1}}.m1{animation:m1 15.26s linear infinite;}@keyframes m2{0%,17.34%{opacity:0}17.74%,100%{opacity:1}}.m2{animation:m2 15.26s linear infinite;}@keyframes m3{0%,34.68%{opacity:0}35.08%,100%{opacity:1}}.m3{animation:m3 15.26s linear infinite;}@keyframes m4{0%,43.34%{opacity:0}43.74%,100%{opacity:1}}.m4{animation:m4 15.26s linear infinite;}@keyframes m5{0%,5.07%{opacity:0}5.47%,100%{opacity:1}}.m5{animation:m5 15.26s linear infinite;}@keyframes m6{0%,10.14%{opacity:0}10.54%,100%{opacity:1}}.m6{animation:m6 15.26s linear infinite;}@keyframes m7{0%,8.67%{opacity:0}9.07%,100%{opacity:1}}.m7{animation:m7 15.26s linear infinite;}@keyframes m8{0%,17.34%{opacity:0}17.74%,100%{opacity:1}}.m8{animation:m8 15.26s linear infinite;}@keyframes m9{0%,26.01%{opacity:0}26.41%,100%{opacity:1}}.m9{animation:m9 15.26s linear infinite;}@keyframes m10{0%,34.68%{opacity:0}35.08%,100%{opacity:1}}.m10{animation:m10 15.26s linear infinite;}@keyframes m11{0%,43.34%{opacity:0}43.74%,100%{opacity:1}}.m11{animation:m11 15.26s linear infinite;}@keyframes m12{0%,52.01%{opacity:0}52.41%,100%{opacity:1}}.m12{animation:m12 15.26s linear infinite;}@keyframes m13{0%,60.68%{opacity:0}61.08%,100%{opacity:1}}.m13{animation:m13 15.26s linear infinite;}@keyframes m14{0%,5.07%{opacity:0}5.47%,100%{opacity:1}}.m14{animation:m14 15.26s linear infinite;}@keyframes m15{0%,10.14%{opacity:0}10.54%,100%{opacity:1}}.m15{animation:m15 15.26s linear infinite;}@keyframes m16{0%,15.21%{opacity:0}15.61%,100%{opacity:1}}.m16{animation:m16 15.26s linear infinite;}@keyframes m17{0%,0.00%{transform:scaleX(0)}60.68%,100%{transform:scaleX(1)}}.m17{animation:m17 15.26s linear infinite;transform-box:fill-box;transform-origin:left;}@keyframes m18{0%,60.68%{opacity:0}61.08%,100%{opacity:1}}.m18{animation:m18 15.26s linear infinite;}@keyframes m19{0%,0.00%{transform:scaleX(0)}43.82%,100%{transform:scaleX(1)}}.m19{animation:m19 15.26s linear infinite;transform-box:fill-box;transform-origin:left;}@keyframes m20{0%,43.82%{opacity:0}44.22%,100%{opacity:1}}.m20{animation:m20 15.26s linear infinite;}@keyframes m21{0%,0.00%{transform:scaleX(0)}29.97%,100%{transform:scaleX(1)}}.m21{animation:m21 15.26s linear infinite;transform-box:fill-box;transform-origin:left;}@keyframes m22{0%,29.97%{opacity:0}30.37%,100%{opacity:1}}.m22{animation:m22 15.26s linear infinite;}@keyframes m23{0%,0.00%{transform:scaleX(0)}15.21%,100%{transform:scaleX(1)}}.m23{animation:m23 15.26s linear infinite;transform-box:fill-box;transform-origin:left;}@keyframes m24{0%,15.21%{opacity:0}15.61%,100%{opacity:1}}.m24{animation:m24 15.26s linear infinite;}}</style>
+<rect width="860" height="646" fill="#ffffff"/>
+<text x="24.0" y="38.0" font-size="18" fill="#191919" font-weight="600" text-anchor="start" >One real task, on a map of the app</text>
+<text x="24.0" y="62.0" font-size="14" fill="#191919" font-weight="400" text-anchor="start" >“Windows 11 pen drawing over controls instead of interacting with them”</text>
+<text x="24.0" y="82.0" font-size="13" fill="#666666" font-weight="400" text-anchor="start" >Every dot is a page of the saved Windows Settings. Slowed down 10 times, with the time spread evenly over the clicks.</text>
+<text x="162.0" y="116.0" font-size="13" fill="#666666" font-weight="400" text-anchor="start" >Start</text>
+<circle cx="146" cy="112" r="6" fill="#666666"/>
+<circle cx="64" cy="196" r="6" fill="#666666"/>
+<circle cx="40" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="56" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="72" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="88" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="40" cy="240" r="4" fill="#b3b3b3"/>
+<circle cx="56" cy="240" r="4" fill="#b3b3b3"/>
+<circle cx="72" cy="240" r="4" fill="#b3b3b3"/>
+<circle cx="88" cy="240" r="4" fill="#b3b3b3"/>
+<circle cx="40" cy="256" r="4" fill="#b3b3b3"/>
+<circle cx="56" cy="256" r="4" fill="#b3b3b3"/>
+<circle cx="72" cy="256" r="4" fill="#b3b3b3"/>
+<circle cx="88" cy="256" r="4" fill="#b3b3b3"/>
+<circle cx="40" cy="272" r="4" fill="#b3b3b3"/>
+<circle cx="56" cy="272" r="4" fill="#b3b3b3"/>
+<circle cx="72" cy="272" r="4" fill="#b3b3b3"/>
+<circle cx="88" cy="272" r="4" fill="#b3b3b3"/>
+<circle cx="146" cy="196" r="6" fill="#666666"/>
+<circle cx="122" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="138" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="154" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="170" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="122" cy="240" r="4" fill="#b3b3b3"/>
+<circle cx="138" cy="240" r="4" fill="#b3b3b3"/>
+<circle cx="154" cy="240" r="4" fill="#b3b3b3"/>
+<circle cx="170" cy="240" r="4" fill="#b3b3b3"/>
+<circle cx="228" cy="196" r="6" fill="#666666"/>
+<circle cx="204" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="220" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="236" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="252" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="204" cy="240" r="4" fill="#b3b3b3"/>
+<circle cx="220" cy="240" r="4" fill="#b3b3b3"/>
+<circle cx="236" cy="240" r="4" fill="#b3b3b3"/>
+<circle cx="310" cy="196" r="6" fill="#666666"/>
+<circle cx="286" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="302" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="318" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="334" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="392" cy="196" r="6" fill="#666666"/>
+<circle cx="368" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="384" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="400" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="474" cy="196" r="6" fill="#666666"/>
+<circle cx="450" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="466" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="482" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="498" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="450" cy="240" r="4" fill="#b3b3b3"/>
+<circle cx="466" cy="240" r="4" fill="#b3b3b3"/>
+<circle cx="482" cy="240" r="4" fill="#b3b3b3"/>
+<circle cx="498" cy="240" r="4" fill="#b3b3b3"/>
+<circle cx="450" cy="256" r="4" fill="#b3b3b3"/>
+<circle cx="466" cy="256" r="4" fill="#b3b3b3"/>
+<circle cx="482" cy="256" r="4" fill="#b3b3b3"/>
+<circle cx="556" cy="196" r="6" fill="#666666"/>
+<circle cx="532" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="548" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="564" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="580" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="532" cy="240" r="4" fill="#b3b3b3"/>
+<circle cx="548" cy="240" r="4" fill="#b3b3b3"/>
+<circle cx="564" cy="240" r="4" fill="#b3b3b3"/>
+<circle cx="580" cy="240" r="4" fill="#b3b3b3"/>
+<circle cx="532" cy="256" r="4" fill="#b3b3b3"/>
+<circle cx="548" cy="256" r="4" fill="#b3b3b3"/>
+<circle cx="564" cy="256" r="4" fill="#b3b3b3"/>
+<circle cx="580" cy="256" r="4" fill="#b3b3b3"/>
+<circle cx="532" cy="272" r="4" fill="#b3b3b3"/>
+<circle cx="548" cy="272" r="4" fill="#b3b3b3"/>
+<circle cx="564" cy="272" r="4" fill="#b3b3b3"/>
+<circle cx="580" cy="272" r="4" fill="#b3b3b3"/>
+<circle cx="532" cy="288" r="4" fill="#b3b3b3"/>
+<circle cx="548" cy="288" r="4" fill="#b3b3b3"/>
+<circle cx="564" cy="288" r="4" fill="#b3b3b3"/>
+<circle cx="580" cy="288" r="4" fill="#b3b3b3"/>
+<circle cx="532" cy="304" r="4" fill="#b3b3b3"/>
+<circle cx="548" cy="304" r="4" fill="#b3b3b3"/>
+<circle cx="564" cy="304" r="4" fill="#b3b3b3"/>
+<circle cx="580" cy="304" r="4" fill="#b3b3b3"/>
+<circle cx="532" cy="320" r="4" fill="#b3b3b3"/>
+<circle cx="548" cy="320" r="4" fill="#b3b3b3"/>
+<circle cx="564" cy="320" r="4" fill="#b3b3b3"/>
+<circle cx="580" cy="320" r="4" fill="#b3b3b3"/>
+<circle cx="532" cy="336" r="4" fill="#b3b3b3"/>
+<circle cx="548" cy="336" r="4" fill="#b3b3b3"/>
+<circle cx="564" cy="336" r="4" fill="#b3b3b3"/>
+<circle cx="580" cy="336" r="4" fill="#b3b3b3"/>
+<circle cx="532" cy="352" r="4" fill="#b3b3b3"/>
+<circle cx="548" cy="352" r="4" fill="#b3b3b3"/>
+<circle cx="638" cy="196" r="6" fill="#666666"/>
+<circle cx="614" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="630" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="646" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="662" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="614" cy="240" r="4" fill="#b3b3b3"/>
+<circle cx="630" cy="240" r="4" fill="#b3b3b3"/>
+<circle cx="646" cy="240" r="4" fill="#b3b3b3"/>
+<circle cx="662" cy="240" r="4" fill="#b3b3b3"/>
+<circle cx="614" cy="256" r="4" fill="#b3b3b3"/>
+<circle cx="630" cy="256" r="4" fill="#b3b3b3"/>
+<circle cx="646" cy="256" r="4" fill="#b3b3b3"/>
+<circle cx="662" cy="256" r="4" fill="#b3b3b3"/>
+<circle cx="614" cy="272" r="4" fill="#b3b3b3"/>
+<circle cx="630" cy="272" r="4" fill="#b3b3b3"/>
+<circle cx="646" cy="272" r="4" fill="#b3b3b3"/>
+<circle cx="662" cy="272" r="4" fill="#b3b3b3"/>
+<circle cx="614" cy="288" r="4" fill="#b3b3b3"/>
+<circle cx="630" cy="288" r="4" fill="#b3b3b3"/>
+<circle cx="646" cy="288" r="4" fill="#b3b3b3"/>
+<circle cx="662" cy="288" r="4" fill="#b3b3b3"/>
+<circle cx="614" cy="304" r="4" fill="#b3b3b3"/>
+<circle cx="630" cy="304" r="4" fill="#b3b3b3"/>
+<circle cx="646" cy="304" r="4" fill="#b3b3b3"/>
+<circle cx="662" cy="304" r="4" fill="#b3b3b3"/>
+<circle cx="614" cy="320" r="4" fill="#b3b3b3"/>
+<circle cx="630" cy="320" r="4" fill="#b3b3b3"/>
+<circle cx="646" cy="320" r="4" fill="#b3b3b3"/>
+<circle cx="662" cy="320" r="4" fill="#b3b3b3"/>
+<circle cx="614" cy="336" r="4" fill="#b3b3b3"/>
+<circle cx="720" cy="196" r="6" fill="#666666"/>
+<circle cx="696" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="712" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="728" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="744" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="802" cy="196" r="6" fill="#666666"/>
+<circle cx="778" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="794" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="810" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="826" cy="224" r="4" fill="#b3b3b3"/>
+<circle cx="778" cy="240" r="4" fill="#b3b3b3"/>
+<g class="m1"><path d="M146,112 Q105,154 64,196" fill="none" stroke="#eb6834" stroke-width="2.5" stroke-linecap="round"/><circle cx="64" cy="196" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="m2"><path d="M64,196 Q52,226 40,256" fill="none" stroke="#eb6834" stroke-width="2.5" stroke-linecap="round"/><circle cx="40" cy="256" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="m3"><path d="M40,256 Q146,320 252,224" fill="none" stroke="#eb6834" stroke-width="2.5" stroke-linecap="round"/><circle cx="252" cy="224" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="m4"><path d="M252,224 Q154,370 56,256" fill="none" stroke="#eb6834" stroke-width="2.5" stroke-linecap="round"/><circle cx="56" cy="256" r="6" fill="#eb6834" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="m5"><path d="M146,112 Q187,154 228,196" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linecap="round"/><circle cx="228" cy="196" r="6" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<g class="m6"><path d="M228,196 Q216,218 204,240" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linecap="round"/><circle cx="204" cy="240" r="6" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/></g>
+<text x="64.0" y="180.0" font-size="11.5" fill="#191919" font-weight="400" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Accessibility</text>
+<text x="146.0" y="180.0" font-size="11.5" fill="#191919" font-weight="400" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Apps</text>
+<text x="228.0" y="166.0" font-size="11.5" fill="#191919" font-weight="400" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Bluetooth &amp;</text>
+<text x="228.0" y="180.0" font-size="11.5" fill="#191919" font-weight="400" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">devices</text>
+<text x="310.0" y="180.0" font-size="11.5" fill="#191919" font-weight="400" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Gaming</text>
+<text x="392.0" y="166.0" font-size="11.5" fill="#191919" font-weight="400" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Network &amp;</text>
+<text x="392.0" y="180.0" font-size="11.5" fill="#191919" font-weight="400" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">internet</text>
+<text x="474.0" y="180.0" font-size="11.5" fill="#191919" font-weight="400" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Personalization</text>
+<text x="556.0" y="166.0" font-size="11.5" fill="#191919" font-weight="400" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Privacy &amp;</text>
+<text x="556.0" y="180.0" font-size="11.5" fill="#191919" font-weight="400" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">security</text>
+<text x="638.0" y="180.0" font-size="11.5" fill="#191919" font-weight="400" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">System</text>
+<text x="720.0" y="166.0" font-size="11.5" fill="#191919" font-weight="400" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Time &amp;</text>
+<text x="720.0" y="180.0" font-size="11.5" fill="#191919" font-weight="400" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">language</text>
+<text x="802.0" y="166.0" font-size="11.5" fill="#191919" font-weight="400" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Windows</text>
+<text x="802.0" y="180.0" font-size="11.5" fill="#191919" font-weight="400" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Update</text>
+<circle cx="204" cy="240" r="10" fill="none" stroke="#191919" stroke-width="2"/>
+<line x1="211" y1="247" x2="228" y2="280" stroke="#191919"/>
+<text x="232.0" y="288.0" font-size="13" fill="#191919" font-weight="600" text-anchor="start" >The right page: Pen &amp; Windows Ink</text>
+<circle cx="30" cy="395" r="6" fill="#eb6834"/>
+<text x="44.0" y="400.0" font-size="14" fill="#191919" font-weight="600" text-anchor="start" >No map</text>
+<text x="150.0" y="400.0" font-size="13" fill="#191919" font-weight="400" text-anchor="start" class="m7">1. Accessibility</text>
+<text x="268.4" y="400.0" font-size="13" fill="#191919" font-weight="400" text-anchor="start" class="m8">2. Mouse</text>
+<text x="347.4" y="400.0" font-size="13" fill="#191919" font-weight="400" text-anchor="start" class="m9">3. Mouse pointer (did not open)</text>
+<text x="561.6" y="400.0" font-size="13" fill="#191919" font-weight="400" text-anchor="start" class="m10">4. Mouse</text>
+<text x="640.6" y="400.0" font-size="13" fill="#191919" font-weight="400" text-anchor="start" class="m11">5. Mouse pointer and touch</text>
+<text x="150.0" y="422.0" font-size="13" fill="#191919" font-weight="400" text-anchor="start" class="m12">6. Mouse (did not open)</text>
+<text x="317.8" y="422.0" font-size="13" fill="#191919" font-weight="600" text-anchor="start" class="m13">Done ✗ wrong page</text>
+<circle cx="30" cy="451" r="6" fill="#257de0"/>
+<text x="44.0" y="456.0" font-size="14" fill="#191919" font-weight="600" text-anchor="start" >AI-only map</text>
+<text x="150.0" y="456.0" font-size="13" fill="#191919" font-weight="400" text-anchor="start" class="m14">1. Bluetooth &amp; devices</text>
+<text x="313.8" y="456.0" font-size="13" fill="#191919" font-weight="400" text-anchor="start" class="m15">2. Pen &amp; Windows Ink</text>
+<text x="476.4" y="456.0" font-size="13" fill="#191919" font-weight="600" text-anchor="start" class="m16">Done ✓ right page</text>
+<text x="24.0" y="502.0" font-size="14" fill="#191919" font-weight="600" text-anchor="start" >How long the model took on this task</text>
+<text x="138.0" y="532.0" font-size="13" fill="#191919" font-weight="400" text-anchor="end" >No map</text>
+<rect x="150" y="518" width="500.0" height="19" rx="3" fill="#eb6834" class="m17"/>
+<text x="658.0" y="532.0" font-size="13" fill="#191919" font-weight="400" text-anchor="start" class="m18">0.93 s, wrong page</text>
+<text x="138.0" y="560.0" font-size="13" fill="#191919" font-weight="400" text-anchor="end" >Search</text>
+<rect x="150" y="546" width="361.1" height="19" rx="3" fill="#b3b3b3" class="m19"/>
+<text x="519.1" y="560.0" font-size="13" fill="#191919" font-weight="400" text-anchor="start" class="m20">0.67 s, right page</text>
+<text x="138.0" y="588.0" font-size="13" fill="#191919" font-weight="400" text-anchor="end" >Full text map</text>
+<rect x="150" y="574" width="247.0" height="19" rx="3" fill="#b3b3b3" class="m21"/>
+<text x="405.0" y="588.0" font-size="13" fill="#191919" font-weight="400" text-anchor="start" class="m22">0.46 s, right page</text>
+<text x="138.0" y="616.0" font-size="13" fill="#191919" font-weight="600" text-anchor="end" >AI-only map</text>
+<rect x="150" y="602" width="125.3" height="19" rx="3" fill="#257de0" class="m23"/>
+<text x="283.3" y="616.0" font-size="13" fill="#191919" font-weight="600" text-anchor="start" class="m24">0.23 s, right page</text>
+</svg>

@@ -1,4 +1,4 @@
-# check_results.py and make_chart.py need nothing. This is only for the code folder.
+# check_results.py, make_chart.py and make_pictures.py need nothing. This is only for the code folder.
 torch==2.16.0
 transformers==5.27.1
 accelerate==1.16.0

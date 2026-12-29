@@ -23,4 +23,6 @@ Out of 200 where it doesn't say otherwise. The rules, written before each test: 
 In the notes, way 1 is no map, way 2 the full map with whole screens, way 3 the full map with changes only, way 4 the short list, way 5
 the AI-only map, way 6 the short list with whole screens, way 7 search, and way 8 no help.
 
+`pictures.json` has a tiny piece of the trained map and the full-map model's scores for one practice step. `make_pictures.py` draws them.
+
 The seconds in test 2 replace the ones in test 1, because test 2 uses a faster software setting for every way.

@@ -13,6 +13,7 @@ from settings_copy import Walk
 FIRST = {"way1": "No map", "way4": "Short list", "way3": "Full text map", "way5": "AI-only map"}
 SEARCH = {"way8": "No help", "way1": "No map", "way3": "Full text map", "way7": "Search", "way5": "AI-only map"}
 MOST_CLICKS = 10
+GPU_PRICE = 2.69                                # dollars an hour for the A100
 
 
 def load(name, skip=1):
@@ -55,11 +56,11 @@ def less_time(tasks, a, b):
 
 
 def table(tasks, ways):
-    print(f"{'':15}finished  clicks  tokens read  seconds   (per task)")
+    print(f"{'':15}finished  clicks  tokens read  context fill  seconds   (per task)   GPU price per 1,000 tasks")
     for way, label in ways.items():
         w = [t[way] for t in tasks]
         mean = lambda k: sum(x[k] for x in w) / len(w)
-        print(f"{label:15}{sum(x['finished'] for x in w):4} of {len(w)}{mean('clicks'):7.2f}{mean('tokens'):13,.0f}{mean('seconds'):9.2f}")
+        print(f"{label:15}{sum(x['finished'] for x in w):4} of {len(w)}{mean('clicks'):7.2f}{mean('tokens'):13,.0f}{mean('fill'):14,.0f}{mean('seconds'):9.2f}{'':15}${mean('seconds') / 3600 * GPU_PRICE * 1000:.2f}")
     for source in ("Super User", "Microsoft", "Windows search list"):
         g = [t for t in tasks if t["from"] == source]
         print(f"  {source} ({len(g)}): " + ", ".join(f"{label} {sum(t[way]['finished'] for t in g)}" for way, label in ways.items()))
