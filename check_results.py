@@ -102,6 +102,7 @@ def main():
     print(f"  the AI-only map failed {len(lost)}: {sum(x['said_done'] for x in lost)} times it stopped on the wrong page, {sum(not x['said_done'] for x in lost)} times it ran out of clicks")
     out = [t["way1"]["picks"] for t in search if not t["way1"]["said_done"]]
     print(f"  no map ran out of clicks {len(out)} times, and clicked something twice or more in {sum(any(p != 'Back' and x.count(p) > 1 for p in x) for x in out)} of those")
+    print(f"  more finished than with no map: full text map {say(compare(search, 'way1', 'way3'))}, search {say(compare(search, 'way1', 'way7'))}")
     both = [t for t in search if t["way1"]["finished"] and t["way5"]["finished"]]
     print(f"  on the {len(both)} tasks that both no map and the AI-only map finished: {less_time(both, 'way1', 'way5'):.0f}% less time")
 

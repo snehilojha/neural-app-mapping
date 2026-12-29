@@ -3,9 +3,12 @@
 An AI agent that uses an app usually has to find its way around from scratch every time. My idea was to give it **one small file per app that
 only the AI can read**, so it already knows the app when it starts. The file is 536 trained notes, stored as numbers and not as text.
 
-I tested it with Qwen3 32B on a saved copy of Windows Settings, using lists of buttons and no screenshots. With the map, the model finished **131 of
-200 tasks**. A simple word search with no training finished 137, and a full text map 136. These are **too close to tell apart**. The map
-was the fastest: **75% less time per task than search, and 54% less than the full text map.**
+I tested it with Qwen3 32B on a saved copy of Windows Settings, using lists of buttons and no screenshots. Two things came out:
+
+1. **A map of the app helps.** I first made a text map: every page and what is on it. With no map, the model finished 117 of 200 tasks.
+   With the full text map it finished 136, and with a simple word search over that map 137.
+2. **The AI-only map is much faster.** It is the same map, trained into the small file. It finished 131, **too close to 136 and 137 to tell
+   apart**. It takes **75% less time per task than search, and 54% less than the full text map.**
 
 ![Tasks finished and seconds per task for the five ways](chart.svg)
 
@@ -89,7 +92,8 @@ text map with the whole screen (135, 0.86 s).
 
 - **It is not proven equal to search or the full text map.** 200 tasks are too few for that. On 67 practice tasks that were never used to pick the
   notes, it finished 41 and the full text map 46.
-- **Finishing more tasks than no map could still be luck.** That range just touches zero. The gain in speed is clear.
+- **For the AI-only map, finishing more tasks than no map could still be luck.** That range just touches zero. The gain in speed is clear. The full
+  text map (9.5 more per 100, 2.2 to 16.8) and search (10.0 more, 2.9 to 17.1) stay above zero.
 - **Updating the map is not tested.** Nothing ever changed in this copy of the app. Fixing only the part that changed is the next step.
 - **It is one app, one model and one training run.** Another model needs its own map, and Qwen probably knew a lot about Windows Settings already.
 - **The tasks have weak spots.** The locked answer of task 32 is wrong. With that fixed, it is 118 for no map, 137 for the full text map, 138 for
